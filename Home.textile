@@ -11,7 +11,7 @@ Cryptopus doesn't wash your dishes nor does it walk your dog. But even better:
 * All your data will be encrypted, including the attachments
 * There is no shared master password.
 * Flock together with other users.
-* Assign passwords to those groups.
+* Assign data to those groups.
 * Cryptopus features LDAP authentication
 * and autologout for your safety!
 
