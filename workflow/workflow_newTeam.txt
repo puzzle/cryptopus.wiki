@@ -1,0 +1,17 @@
+@startuml
+
+title Create New Team
+
+
+start
+
+:Send 'Create Team' form;
+
+:Create New Teampassword;
+
+:add current User to Team;
+
+:add admins and root to Team;
+
+stop
+@enduml

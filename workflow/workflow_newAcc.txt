@@ -1,0 +1,15 @@
+@startuml
+
+title Create New Acc
+
+
+start
+
+:Send 'Create Acc' form;
+
+:Create New account in a Group;
+
+:encrypt Username and Password;
+
+stop
+@enduml
