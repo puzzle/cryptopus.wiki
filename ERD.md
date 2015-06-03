@@ -1,0 +1,1 @@
+![ERD](https://github.com/puzzle/cryptopus/wiki/img/erd.png)
