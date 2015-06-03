@@ -8,4 +8,5 @@
 
 ![Create new acc workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_newTeam.png)
 
-[https://raw.githubusercontent.com/wiki/puzzle/cryptopus/workflow/workflow_newTeam.txt](Workflow in planttext format)
+[Workflow in planttext format]
+(https://raw.githubusercontent.com/wiki/puzzle/cryptopus/workflow/workflow_newTeam.txt)
