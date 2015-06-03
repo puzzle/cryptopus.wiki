@@ -1,1 +1,1 @@
-![ERD](https://github.com/puzzle/cryptopus/wiki/img/erd.png)
+![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)
