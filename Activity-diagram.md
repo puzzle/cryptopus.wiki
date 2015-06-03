@@ -2,11 +2,11 @@
 
 ![Create New Acc workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_newAcc.png)
 
-[Workflow in planttext format](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/workflow/workflow_newAcc.txt)
+[Workflow in plantuml format](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/workflow/workflow_newAcc.txt)
 
 # Create new team
 
 ![Create new acc workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_newTeam.png)
 
-[Workflow in planttext format]
+[Workflow in plantuml format]
 (https://raw.githubusercontent.com/wiki/puzzle/cryptopus/workflow/workflow_newTeam.txt)
