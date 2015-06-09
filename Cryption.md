@@ -16,5 +16,5 @@
 ![Create New User workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_create_user.png)
 
 1. A new RSA key pair is generated
-2. RSA key is encrypted with password from user
+2. RSA private key is encrypted with user's password
 3. RSA key pair saved as User attributes
