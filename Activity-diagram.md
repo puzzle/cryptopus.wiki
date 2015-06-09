@@ -4,7 +4,7 @@
 
 | Name | Description |
 |:------------|:-----------------|
-|private_key encrypted|This is a encrypted private_key|
+|private_key encrypted|This is an encrypted private_key|
 |private_key| This key is used to decrypt passwords|
 |public_key|This key is used to decrypt passwords|
 |Clear-text password|A normal password|
