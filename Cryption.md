@@ -4,11 +4,11 @@
 
 | Name | Description |
 |:------------|:-----------------|
-|private_key encrypted|This is an encrypted private_key|
-|private_key| This key is used to decrypt passwords|
-|public_key|This key is used to decrypt passwords|
-|Clear-text password|A normal password|
-|Hash-password|A password which is encrypted|
+|private_key encrypted|Private RSA key encrypted with user's password|
+|private_key|Unencrypted private RSA key to decrypt team passwords|
+|public_key|Public RSA key to encrypt team passwords|
+|Plain-text password|User's password as plain-text|
+|Hash-password|User's hashed password|
 
 
 # Create new User
