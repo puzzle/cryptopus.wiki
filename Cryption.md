@@ -7,8 +7,8 @@
 |private_key encrypted|Private RSA key encrypted with user's password|
 |private_key|Unencrypted private RSA key to decrypt team passwords|
 |public_key|Public RSA key to encrypt team passwords|
-|Plain-text password|User's password as plain-text|
-|Hash-password|User's hashed password|
+|Plain-text password|Password as plain-text|
+|Encryped password|Encrypted password|
 
 
 # Create new User
