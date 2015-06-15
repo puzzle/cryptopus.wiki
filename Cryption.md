@@ -43,11 +43,11 @@
 ![Create acc work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_creat_account.png)
 
 1. Encrypted team-password is decrypted with Bob's private key
-2. Plain-text account-password is encrypted with plain-text team-password
-3. Encrypted password saved as Account attribute
+2. Plain-text account-password, usernam and attachment is encrypted with plain-text team-password
+3. Encrypted account(password, username, attachment) saved as Account attributes
 
 
-# User Bob read account password
+# User Bob reads account password
 
 ![Read acc pw as user work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_read_acc_pw_as_user.png)
 
