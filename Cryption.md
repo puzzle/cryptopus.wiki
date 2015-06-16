@@ -35,7 +35,7 @@
 3. Encrypted password saved as Teammember attribute
 4. If no Root: root will not have access on this Team | if private: admins will not have access on this Team
 
-**Ther will be no passwords in the Model Team**
+**There will be no passwords in the model Team**
 
 # User Bob adds Alice to Team
 
@@ -80,7 +80,7 @@
 1. The user Bob changes his LDAP passowrd
 2. Bob login on Cryptopus with his new password
 3. A Form will be shown, in which Bob must enter the new and the old password
-4. Is the old password field filled?
+4. Does Bob remember the old password?
 5. If not a new recrypt request will be created
 6. Else, decrypt encrypted private key with old password
 7. Encrypt private key with new password and save in DB
@@ -89,19 +89,18 @@
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_root_process_users_recrypt_request.png)
 
-1. After the recrypt request is created the root is login
-2. Root accepts the recrypt request
-3. Decrypt encrypted team-password with root's private key
-4. The team-password will now be encrypted with Bob's public key
+1. Root logs in and applies Bob's recrypt request
+2. Process all teams with Bob's membership which are accessible by root
+3. Decrypt encrypted team-password with root's private key 
+4. Team-password is encrypted with Bob's new public key
 
 
 #Admin process Bobs recrypt request
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_admin_process_users_recrypt_request.png)
 
-1. After the recrypt request is created an admin is login
-2. Admin accepts the recrypt request
-3. Decrypt encrypted team-password with admin's private key
-4. The team-password will now be encrypted with Bob's public key
-
+1. Admin logs in and applies Bob's recrypt request
+2. Process all teams with Bob's membership which are accessible by admin
+3. Decrypt encrypted team-password with admin's private key 
+4. Team-password is encrypted with Bob's new public key
 
