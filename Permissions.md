@@ -20,8 +20,10 @@ Every User can create a new Team
 
 ### Delete Team
 
-1. Last Teammember
-2. Teamadmin
+1. Admin
+2. Root
+
+**Root and Admin can also delete teams if they are no Teammember**
 
 ### Add/Remove Teammember
 
