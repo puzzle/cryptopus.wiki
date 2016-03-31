@@ -1,0 +1,1 @@
+![](https://github.com/puzzle/cryptopus/blob/master/doc/fixtures.png)
