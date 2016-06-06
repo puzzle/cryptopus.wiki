@@ -1,6 +1,6 @@
 # Fabricator
 
-There are four fabricator to generate a team, group, account or user.
+There are four fabricators to generate a team, group, account or user.
 All Attributes are generated randomly.
 
 ## Account
@@ -23,11 +23,6 @@ To create a private_team:
 `Fabricate(:private_team)`
 
 Creating a team creates a group and an account or it aswell. Additionaly it fabricates a User as it's creator and, for non_private Teams, adds every available admin to the list of teammembers.
-
-## Groups
-
-To create a group:
-`Fabricate(:group)`
 
 ##Users
 
