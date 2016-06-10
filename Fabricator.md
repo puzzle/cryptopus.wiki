@@ -1,6 +1,6 @@
 # Fabricator
 
-There are four fabricators to generate a team, group, account or user.
+There are four fabricators to generate a team, group, account or user to use in order to test code.
 All Attributes are generated randomly.
 
 ## Account
