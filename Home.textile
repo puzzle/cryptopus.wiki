@@ -33,5 +33,4 @@ Cryptopus was developed by the open source enthusiasts at "Puzzle ITC":http://ww
 
 You may also follow and contact us on Identi.ca or Twitter:
 
-* "http://identi.ca/puzzleitc":http://identi.ca/puzzleitc
 * "http://twitter.com/puzzleitc":http://twitter.com/puzzleitc
