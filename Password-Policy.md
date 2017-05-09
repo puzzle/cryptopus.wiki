@@ -1,5 +1,3 @@
-# Password Policy
-
 The Password Policy is implemented with https://github.com/fnando/password_strength.
 
 Validates the strength of a password according to several rules:
