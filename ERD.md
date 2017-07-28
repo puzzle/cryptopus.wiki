@@ -5,7 +5,7 @@ This is an entity relationship diagram based on the cryptopus' database and mode
 [![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)
 
 ### Bachman notation
-
+![](http://wc1.smartdraw.com/entity-relationship-diagram/img/bachman-style.jpg)
 (http://wc1.smartdraw.com/entity-relationship-diagram/img/bachman-style.jpg)
 
 ### Update ERD
