@@ -12,7 +12,7 @@ The Bachman notation is used in the ERD. Here's an example:
 
 ### Update ERD
 
-1. Install rails-erd: [install guide](http://rails-erd.rubyforge.org/install.html)
+1. Install rails-erd: [install guide](https://github.com/voormedia/rails-erd)
 
 2. Type following command in cryptopus-root directory:  *erd --notation=bachman --filetype=png*
 
