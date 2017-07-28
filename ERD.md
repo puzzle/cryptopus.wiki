@@ -6,7 +6,7 @@ This is an entity relationship diagram based on the cryptopus' database and mode
 
 ### Bachman notation
 
-The Bachman notation is used in the ERD
+The Bachman notation is used in the ERD. Here's an example:
 
 ![](http://wc1.smartdraw.com/entity-relationship-diagram/img/bachman-style.jpg)
 
