@@ -24,7 +24,7 @@ To create a private_team:
 
 Creating a team creates a group and an account for it aswell. Additionaly it fabricates a User as it's creator and, for non_private Teams, adds every available admin to the list of teammembers.
 
-##Users
+## Users
 
 A created User can be a simple 'user' or an 'admin'
 
