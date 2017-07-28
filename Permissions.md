@@ -41,8 +41,3 @@ Every User can create a new Team
 
 1. Teammember
 2. Teamadmin
-
-
-**Page in progress !**
-
-
