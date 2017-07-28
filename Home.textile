@@ -2,6 +2,8 @@ Welcome to the Cryptopus Wiki!
 
 [![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)
 
+![](https://github.com/puzzle/cryptopus/blob/master/doc/fixtures.png)
+
 h1. Yes, It's Open Source
 
 Cryptopus is licensed under the "GNU AFFERO GENERAL PUBLIC LICENSE v3":http://www.opensource.org/licenses/agpl-v3.html
