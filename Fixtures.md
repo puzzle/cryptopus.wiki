@@ -5,4 +5,4 @@ On the picture you can see the fixtures.
 
 Text for create a diagram on [planttext](http://planttext.com):
 
-[Text](https://github.com/puzzle/cryptopus/blob/master/doc/fixtures-visualisation)
+[Text Fixtures](https://github.com/puzzle/cryptopus/blob/master/doc/fixtures-visualisation)
