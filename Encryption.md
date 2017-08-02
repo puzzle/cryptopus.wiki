@@ -2,8 +2,6 @@
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
-![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/permissions_edit_account.png)
-
 | Name | Description |
 |:------------|:-----------------|
 |private_key encrypted|Private RSA key encrypted with user's password|
