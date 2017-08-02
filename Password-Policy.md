@@ -25,3 +25,5 @@ Weak:
 Good:
 
 Strong:
+
+https://github.com/puzzle/cryptopus/blob/master/app/assets/images/strong.png
