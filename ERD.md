@@ -1,6 +1,6 @@
 ### ERD
 
-This is an entity relationship diagram based on the cryptopus' database and models
+This is an entity relationship diagram based on the cryptopus' database and models:
 
 [![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)
 
