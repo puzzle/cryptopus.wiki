@@ -2,7 +2,7 @@ Welcome to the Cryptopus Wiki!
 
 h1. Yes, It's Open Source
 
-![](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/cryptopussy.svg)
+![cryptopus](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/cryptopussy.svg)
 
 Cryptopus is licensed under the "GNU Affero General Public License v3":http://www.opensource.org/licenses/agpl-v3.html
 
