@@ -1,4 +1,4 @@
-#Caption
+# Caption
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
@@ -85,7 +85,7 @@
 6. Else, decrypt encrypted private key with old password
 7. Encrypt private key with new password and save in DB
 
-#Root process Bobs recrypt request
+# Root process Bobs recrypt request
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_root_process_users_recrypt_request.png)
 
@@ -95,7 +95,7 @@
 4. Team-password is encrypted with Bob's new public key
 
 
-#Admin process Bobs recrypt request
+# Admin process Bobs recrypt request
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_admin_process_users_recrypt_request.png)
 
