@@ -20,3 +20,8 @@ Some results:
 * `myPass145`: good
 * `myPass145$`: strong
 
+Weak:
+
+Good:
+
+Strong:
