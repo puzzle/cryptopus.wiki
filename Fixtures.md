@@ -1,4 +1,4 @@
-On the picture you can see the fixtures.
+On the picture you can see the fixtures of cryptopus.
 
 ![](https://github.com/puzzle/cryptopus/blob/master/doc/fixtures.png)
 
