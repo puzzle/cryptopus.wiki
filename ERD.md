@@ -4,6 +4,8 @@ This is an entity relationship diagram based on the cryptopus' database and mode
 
 [![Cryptopussy](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/cryptopussy.svg)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/cryptopussy.svg)
 
+[![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/erd.png)
+
 ### Bachman notation
 
 The Bachman notation is used in the ERD. Here's an example:
