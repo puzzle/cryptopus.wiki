@@ -22,7 +22,11 @@ Some results:
 
 Weak:
 
+[![Weak](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/weak.png)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/weak.png)
+
 Good:
+
+[![Good](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/good.png)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/good.png)
 
 Strong:
 
