@@ -2,7 +2,7 @@ Welcome to the Cryptopus Wiki!
 
 h1. Yes, It's Open Source
 
-Cryptopus is licensed under the "GNU AFFERO GENERAL PUBLIC LICENSE v3":http://www.opensource.org/licenses/agpl-v3.html
+Cryptopus is licensed under the "Gnu Affero General Public License v3":http://www.opensource.org/licenses/agpl-v3.html
 
 h1. Short Sales Pitch
 
