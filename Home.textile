@@ -1,7 +1,6 @@
 Welcome to the Cryptopus Wiki!
 
-
-[![ERD](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/permissions_update_user.png)](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/permissions_update_user.png)
+![Cryptopussy](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/cryptopussy.svg)
 
 h1. Yes, It's Open Source
 
