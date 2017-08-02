@@ -1,6 +1,7 @@
 Welcome to the Cryptopus Wiki!
 
 ![Cryptopussy](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
+![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
 h1. Yes, It's Open Source
 
