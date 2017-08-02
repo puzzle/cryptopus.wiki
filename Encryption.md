@@ -2,7 +2,7 @@
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
-![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
+![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/permissions_update_user.png)
 
 | Name | Description |
 |:------------|:-----------------|
