@@ -4,8 +4,6 @@ Welcome to the Cryptopus Wiki!
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
-![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/permissions_update_user.png)
-
 h1. Yes, It's Open Source
 
 Cryptopus is licensed under the "GNU Affero General Public License v3":http://www.opensource.org/licenses/agpl-v3.html
