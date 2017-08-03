@@ -4,6 +4,6 @@
 
 ![Users](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/users.png)
 
-** retreiving account details **
+**retreiving account details**
 
 ![Account](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/account.png)
