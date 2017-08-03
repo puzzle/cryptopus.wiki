@@ -1,5 +1,3 @@
-# Screenshots
-
 You can catch a glimpse of Cryptopus with these screenshots.
 
 ## Mainpage
