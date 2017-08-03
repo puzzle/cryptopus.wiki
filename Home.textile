@@ -30,6 +30,10 @@ So calculate the risk this setup might pose and choose a good password. Cryptopu
 
 Under no circumstances can we ever be held liable for password theft, lost passwords or any other inconvenience caused by using cryptopus. Please read this paragraph three more times, it's important!
 
+h1. How it works
+
+Check out "Encryption":https://github.com/puzzle/cryptopus/wiki/Encryption to see how it works.
+
 h1. Get in Touch
 
 Cryptopus was developed by the open source enthusiasts at "Puzzle ITC":http://www.puzzle.ch/ This doesn't mean you can't engage in further enhancing the software. Please get in touch with us.
