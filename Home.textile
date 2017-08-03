@@ -19,7 +19,8 @@ Cryptopus doesn't wash your dishes nor does it walk your dog. But even better:
 
 h1. Some Screenshots
 
-Catch a glimpse of Cryptopus with "these screenshots":http://sourceforge.net/project/screenshots.php?group_id=218570 on SourceForge.net.
+Catch a glimpse of Cryptopus with "these screenshots":https://github.com/puzzle/cryptopus/wiki/Screenshots.
+
 
 h1. A Few Words of Warning
 
