@@ -1,4 +1,4 @@
-# Caption
+## Caption
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
@@ -17,7 +17,7 @@
 |User Alice|An example user named Alice|
 
 
-# Create new User
+## Create new User
 
 ![Create New User work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_create_user.png)
 
@@ -26,7 +26,7 @@
 3. RSA key pair saved as User attributes
 
 
-# User Bob creates new Team
+## User Bob creates new Team
 
 ![Create New Team work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_create_team.png)
 
@@ -37,7 +37,7 @@
 
 **There will be no passwords in the model Team**
 
-# User Bob adds Alice to Team
+## User Bob adds Alice to Team
 
 ![Add user to team work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_add_user_to_team.png)
 
@@ -46,7 +46,7 @@
 3. Encrypted password saved in new Teammember as attribute
 
 
-# User Bob creates account
+## User Bob creates account
 
 ![Create acc work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_creat_account.png)
 
@@ -55,7 +55,7 @@
 3. Encrypted account-data saved as Account attributes
 
 
-# User Bob reads account data
+## User Bob reads account data
 
 ![Read acc pw as user work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_read_acc_pw_as_user.png)
 
@@ -63,7 +63,7 @@
 2. Encrypted account-data is decrypted with plain-text team-password
 
 
-# User Bob login
+## User Bob login
 
 ![Login work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_login.png)
 
@@ -73,7 +73,7 @@
 
 **The private RSA key will never be saved in plain-text except in a session!**
 
-# Bob provides new LDAP password
+## Bob provides new LDAP password
 
 ![new LDAP password workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/worflow_user_provides_new_ldap_pw.png)
 
@@ -85,7 +85,7 @@
 6. Else, decrypt encrypted private key with old password
 7. Encrypt private key with new password and save in DB
 
-# Root process Bobs recrypt request
+## Root process Bobs recrypt request
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_root_process_users_recrypt_request.png)
 
@@ -95,7 +95,7 @@
 4. Team-password is encrypted with Bob's new public key
 
 
-# Admin process Bobs recrypt request
+## Admin process Bobs recrypt request
 
 ![root process Bobs recrypt request](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_admin_process_users_recrypt_request.png)
 
