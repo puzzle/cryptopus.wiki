@@ -1,1 +1,1 @@
-# User manual
+## User manual für die "Search" Funktion im Cryptopus.
