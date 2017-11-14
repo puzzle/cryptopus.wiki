@@ -12,7 +12,7 @@ and replace XYZ in the following command with the key:
 `\curl -sSL https://get.rvm.io | bash -s stable`
 `source /home/sascha/.rvm/scripts/rvm`
 
-Should you require information regarding RVM visit [rvm.io](https://rvm.io).
+Should you require more information regarding RVM visit [rvm.io](https://rvm.io).
 
 -Install Ruby and the Ruby-Bundler:
 `rvm install 2.2.6`
