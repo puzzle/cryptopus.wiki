@@ -1,6 +1,6 @@
 ## Setup Development Environment
 
-### Install the database and dependencies using this command:
+### Install the database and dependencies using this command (Ubuntu):
 `sudo apt-get install sqlite3 mysql-client libmysqlclient-dev libqtwebkit-dev`
 
 ### Install RVM (Ruby Version Manager):
@@ -19,17 +19,17 @@ Go to your target Directory and clone the repository:
 
 Build Cryptopus with the bundler:
 
-cd cryptopus
+`cd cryptopus`
 
-bundle install
+`bundle install`
 Create and initialize the database:
 
-rake db:create
+`rake db:create`
+`rake db:setup`
 
-rake db:setup
 Start the Rails server:
 
-rails s
+`rails s`
 
 Browse to https://localhost:3000 and login with default credentials:
 
