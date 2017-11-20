@@ -25,6 +25,7 @@ Build Cryptopus with the bundler:
 Create and initialize the database:
 
 `rake db:create`
+
 `rake db:setup`
 
 Start the Rails server:
