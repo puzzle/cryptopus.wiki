@@ -29,6 +29,8 @@ Create and initialize the database:
 
 `rake db:setup`
 
+`rake geo:fetch`
+
 Start the Rails server:
 
 `rails s`
