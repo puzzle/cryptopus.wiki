@@ -16,4 +16,8 @@ This can be used to Bookmark search results and access them faster in future ses
 
 ### Shortcuts
 
-No matter on which site you are, with the shortcut "ctrl + f" you will get to the search page.
+| Shortcut        | Description |
+| ------------- |:-------------:|
+| ctrl + f      | Find / Search |
+| ctrl + c      | Copy Password |
+| ctrl + u | Copy Username      |
