@@ -38,4 +38,4 @@ h1. Get in Touch
 
 Cryptopus was developed by the open source enthusiasts at "Puzzle ITC":http://www.puzzle.ch/ This doesn't mean you can't engage in further enhancing the software. Please get in touch with us.
 
-You may also follow and contact us on Identi.ca or Twitter: "click here!":https://twitter.com/puzzleitc
+You may also follow and contact us on "Twitter":https://twitter.com/puzzleitc
