@@ -57,7 +57,6 @@ Every User can create a new Team
 |        | public            |                           |       |                 |      |            |
 |        |                   | Create                    | x     |                 |      | x          |
 |        |                   | Delete                    | x     |                 |      | x          |
-|        |                   |                           |       |                 |      |            |
 |        |                   | Add member                | x     |                 |      | x          |
 |        |                   | Remove Member             | x     |                 |      | x          |
 |        |                   | Add Group                 | x     |                 |      | x          |
@@ -66,7 +65,6 @@ Every User can create a new Team
 |        | private           |                           |       |                 |      |            |
 |        |                   | Create                    |       |                 |      | x          |
 |        |                   | Delete                    |       |                 |      | x          |
-|        |                   |                           |       |                 |      |            |
 |        |                   | Add member                |       |                 |      | x          |
 |        |                   | Remove Member             |       |                 |      | x          |
 |        |                   | Add Group                 |       |                 |      | x          |
@@ -76,7 +74,6 @@ Every User can create a new Team
 |        | Add Account       |                           | x     | x               | x    | x          |
 |        | Edit Account      |                           | x     | x               | x    | x          |
 |        | Remove Account    |                           | x     | x               | x    | x          |
-|        |                   |                           |       |                 |      |            |
 | Action |                   |                           |       |                 |      |            |
 |        | Change Password   |                           | x     | x               | x    |            |
 |        |                   |                           |       |                 |      |            |
