@@ -70,13 +70,8 @@ Every User can create a new Team
 |        |                   | Add Group                 |       |                 |      | x          |
 |        |                   | Edit Group                |       |                 |      | x          |
 |        |                   | Remove Group              |       |                 |      | x          |
-| Group  |                   |                           |       |                 |      |            |
-|        | Add Account       |                           | x     | x               | x    | x          |
-|        | Edit Account      |                           | x     | x               | x    | x          |
-|        | Remove Account    |                           | x     | x               | x    | x          |
 | Action |                   |                           |       |                 |      |            |
 |        | Change Password   |                           | x     | x               | x    |            |
-|        |                   |                           |       |                 |      |            |
 |        | Settings          |                           |       |                 |      |            |
 |        |                   | Whitelist Countries / Ips | x     |                 |      |            |
 |        |                   | Configure LDAP server     | x     |                 |      |            |
