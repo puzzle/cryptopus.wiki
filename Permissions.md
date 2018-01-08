@@ -46,7 +46,7 @@ Every User can create a new Team
 |--------|-------------------|---------------------------|-------|-----------------|------|------------|
 | User   |                   |                           |       |                 |      |            |
 |        | Create            |                           | x     | x               |      |            |
-|        | Delete            |                           | x     | x               |      |            |
+|        | Delete            |                           | x     | only non-admins or admins whose LDAP has been deleted |      |            |
 |        | Edit              | Firstname                 | x     | only non-admins |      |            |
 |        |                   | Lastname                  | x     | only non-admins |      |            |
 |        |                   | Username                  | x     |                 |      |            |
