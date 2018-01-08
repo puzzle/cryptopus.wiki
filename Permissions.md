@@ -55,6 +55,7 @@ Every User can create a new Team
 |        | Make ConfAdmin    |                           | x     |                 |      |            |
 | Team   |                   |                           |       |                 |      |            |
 |        | public            |                           |       |                 |      |            |
+|        |                   | List in admin/teams       | x     | x               |      |            |
 |        |                   | Create                    | x     |                 |      | x          |
 |        |                   | Delete                    | x     | only if there's just one user left               |      | x          |
 |        |                   | Add member                | x     |                 |      | x          |
@@ -63,8 +64,9 @@ Every User can create a new Team
 |        |                   | Edit Group                | x     |                 |      | x          |
 |        |                   | Remove Group              | x     |                 |      | x          |
 |        | private           |                           |       |                 |      |            |
+|        |                   | List in admin/teams       | x     | x               |      |            |
 |        |                   | Create                    |       |                 |      | x          |
-|        |                   | Delete                    |       |                 |      | x          |
+|        |                   | Delete                    | (x)     | (only if there's just one user left)               |      | x          |
 |        |                   | Add member                |       |                 |      | x          |
 |        |                   | Remove Member             |       |                 |      | x          |
 |        |                   | Add Group                 |       |                 |      | x          |
