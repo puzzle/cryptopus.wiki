@@ -56,7 +56,7 @@ Every User can create a new Team
 | Team   |                   |                           |       |                 |      |            |
 |        | public            |                           |       |                 |      |            |
 |        |                   | Create                    | x     |                 |      | x          |
-|        |                   | Delete                    | x     |                 |      | x          |
+|        |                   | Delete                    | x     | x               |      | x          |
 |        |                   | Add member                | x     |                 |      | x          |
 |        |                   | Remove Member             | x     |                 |      | x          |
 |        |                   | Add Group                 | x     |                 |      | x          |
