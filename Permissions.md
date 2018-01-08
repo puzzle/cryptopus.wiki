@@ -74,9 +74,7 @@ Every User can create a new Team
 |        |                   | Remove Group              |       |                 |      | x          |
 | Action |                   |                           |       |                 |      |            |
 |        | Change Password   |                           | x     | x               | x    |            |
-|        | Settings          |                           |       |                 |      |            |
-|        |                   | Whitelist Countries / Ips | x     |                 |      |            |
-|        |                   | Configure LDAP server     | x     |                 |      |            |
+|        | Settings          | Update                    | x     | x               |      |            |
 |        | Recrypt Requests  |                           |       |                 |      |            |
 |        |                   | Send                      | x     |                 | x    |            |
 |        |                   | Receive/Handle            | x     |                 |      |            |
