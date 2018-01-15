@@ -57,7 +57,7 @@ Every User can create a new Team
 |        | public            |                           |       |                 |      |            |
 |        |                   | List in admin/teams       | x     | x               |      |            |
 |        |                   | Create                    | x     |                 |      | x          |
-|        |                   | Delete                    | x     | only if there's just one user left               |      | x          |
+|        |                   | Delete                    | x     | only if there's just one user left               |      |            |
 |        |                   | Add member                | x     |                 |      | x          |
 |        |                   | Remove Member             | x     |                 |      | x          |
 |        |                   | Add Group                 | x     |                 |      | x          |
