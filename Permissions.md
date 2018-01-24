@@ -52,7 +52,7 @@ Every User can create a new Team
 |        |                   | Username                  | x     |                 |      |            |
 |        |                   | Password                  | x     |                 |      |            |
 |        | Make Admin        |                           | x     |                 |      |            |
-|        | Make ConfAdmin    |                           | x     |                 |      |            |
+|        | Make ConfAdmin    |                           | x     |      x          |      |            |
 | Team   |                   |                           |       |                 |      |            |
 |        | public            |                           |       |                 |      |            |
 |        |                   | List in admin/teams       | x     | x               |      |            |
