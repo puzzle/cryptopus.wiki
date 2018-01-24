@@ -53,6 +53,7 @@ Every User can create a new Team
 |        |                   | Password                  | x     |                 |      |            |
 |        | Make Admin        |                           | x     |                 |      |            |
 |        | Make ConfAdmin    |                           | x     |      x          |      |            |
+|        | Unlock            |                           | x     |      x          |      |            |
 | Team   |                   |                           |       |                 |      |            |
 |        | public            |                           |       |                 |      |            |
 |        |                   | List in admin/teams       | x     | x               |      |            |
