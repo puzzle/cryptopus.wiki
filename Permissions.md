@@ -82,3 +82,4 @@ Every User can create a new Team
 |        | Maintenance Tasks |                           |       |                 |      |            |
 |        |                   | Set root as admin         | x     |                 |      |            |
 |        |                   | New root password         | x     |                 |      |            |
+|        |                   | Removed ldap users        | x     | x               |      |            |
