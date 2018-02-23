@@ -1,0 +1,1 @@
+Add-ons are currently under development [here](https://github.com/puzzle/cryptopus-add-on)
