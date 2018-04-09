@@ -73,9 +73,9 @@ Every User can create a new Team
 |        |                   | Add Group                 |       |                 |      |          | x          |
 |        |                   | Edit Group                |       |                 |      |          | x          |
 |        |                   | Remove Group              |       |                 |      |          | x          |
-|        |                   | Show Team              |       |                 |      |          | x          |
-|        |                   | Show Group              |       |                 |      |          | x          |
-|        |                   | Show Account              |       |                 |      |          | x          |
+|        |                   | Show Team              | x      | (if teammember)   |      |          | x          |
+|        |                   | Show Group              | x      | (if teammember)  |      |          | x          |
+|        |                   | Show Account              | x      | (if teammember)|     |          | x          |
 | Action |                   |                           |       |                 |      |          |            |
 |        | Change Password   |                           | x     | x               | x    |          |            |
 |        | Settings          | Update                    | x     | x               |      |          |            |
