@@ -42,44 +42,44 @@ Every User can create a new Team
 1. Teammember
 2. Teamadmin
 
-|        |                   |                           | Admin | ConfAdmin       | User | Teammember |
-|--------|-------------------|---------------------------|-------|-----------------|------|------------|
-| User   |                   |                           |       |                 |      |            |
-|        | Create            |                           | x     | x               |      |            |
-|        | Delete            |                           | x     | only non-admins or admins whose LDAP has been deleted |      |            |
-|        | Edit              | Firstname                 | x     | only non-admins |      |            |
-|        |                   | Lastname                  | x     | only non-admins |      |            |
-|        |                   | Username                  | x     |                 |      |            |
-|        |                   | Password                  | x     |                 |      |            |
-|        | Make Admin        |                           | x     |                 |      |            |
-|        | Make ConfAdmin    |                           | x     |      x          |      |            |
-|        | Unlock            |                           | x     |      x          |      |            |
-| Team   |                   |                           |       |                 |      |            |
-|        | public            |                           |       |                 |      |            |
-|        |                   | List in admin/teams       | x     | x               |      |            |
-|        |                   | Create                    | x     |                 |      | x          |
-|        |                   | Delete                    | x     | only if there's just one user left               |      |            |
-|        |                   | Add member                | x     |                 |      | x          |
-|        |                   | Remove Member             | x     |                 |      | x          |
-|        |                   | Add Group                 | x     |                 |      | x          |
-|        |                   | Edit Group                | x     |                 |      | x          |
-|        |                   | Remove Group              | x     |                 |      | x          |
-|        | private           |                           |       |                 |      |            |
-|        |                   | List in admin/teams       | x     | x               |      |            |
-|        |                   | Create                    |       |                 |      | x          |
-|        |                   | Delete                    | (x)     | (only if there's just one user left)               |      | x          |
-|        |                   | Add member                |       |                 |      | x          |
-|        |                   | Remove Member             |       |                 |      | x          |
-|        |                   | Add Group                 |       |                 |      | x          |
-|        |                   | Edit Group                |       |                 |      | x          |
-|        |                   | Remove Group              |       |                 |      | x          |
-| Action |                   |                           |       |                 |      |            |
-|        | Change Password   |                           | x     | x               | x    |            |
-|        | Settings          | Update                    | x     | x               |      |            |
-|        | Recrypt Requests  |                           |       |                 |      |            |
-|        |                   | Send                      | x     |                 | x    |            |
-|        |                   | Receive/Handle            | x     |                 |      |            |
-|        | Maintenance Tasks |                           |       |                 |      |            |
-|        |                   | Set root as admin         | x     |                 |      |            |
-|        |                   | New root password         | x     |                 |      |            |
-|        |                   | Removed ldap users        | x     | x               |      |            |
+|        |                   |                           | Admin | ConfAdmin       | User | Api User | Teammember |
+|--------|-------------------|---------------------------|-------|-----------------|------|----------|------------|
+| User   |                   |                           |       |                 |      |          |            |
+|        | Create            |                           | x     | x               |      |          |            |
+|        | Delete            |                           | x     | only non-admins or admins whose LDAP has been deleted |      |          |            |
+|        | Edit              | Firstname                 | x     | only non-admins |      |          |            |
+|        |                   | Lastname                  | x     | only non-admins |      |          |            |
+|        |                   | Username                  | x     |                 |      |          |            |
+|        |                   | Password                  | x     |                 |      |          |            |
+|        | Make Admin        |                           | x     |                 |      |          |            |
+|        | Make ConfAdmin    |                           | x     |      x          |      |          |            |
+|        | Unlock            |                           | x     |      x          |      |          |            |
+| Team   |                   |                           |       |                 |      |          |            |
+|        | public            |                           |       |                 |      |          |            |
+|        |                   | List in admin/teams       | x     | x               |      |          |            |
+|        |                   | Create                    | x     |                 |      |          | x          |
+|        |                   | Delete                    | x     | only if there's just one user left               |      |          |            |
+|        |                   | Add member                | x     |                 |      |          | x          |
+|        |                   | Remove Member             | x     |                 |      |          | x          |
+|        |                   | Add Group                 | x     |                 |      |          | x          |
+|        |                   | Edit Group                | x     |                 |      |          | x          |
+|        |                   | Remove Group              | x     |                 |      |          | x          |
+|        | private           |                           |       |                 |      |          |            |
+|        |                   | List in admin/teams       | x     | x               |      |          |            |
+|        |                   | Create                    |       |                 |      |          | x          |
+|        |                   | Delete                    | (x)     | (only if there's just one user left)               |      |          | x          |
+|        |                   | Add member                |       |                 |      |          | x          |
+|        |                   | Remove Member             |       |                 |      |          | x          |
+|        |                   | Add Group                 |       |                 |      |          | x          |
+|        |                   | Edit Group                |       |                 |      |          | x          |
+|        |                   | Remove Group              |       |                 |      |          | x          |
+| Action |                   |                           |       |                 |      |          |            |
+|        | Change Password   |                           | x     | x               | x    |          |            |
+|        | Settings          | Update                    | x     | x               |      |          |            |
+|        | Recrypt Requests  |                           |       |                 |      |          |            |
+|        |                   | Send                      | x     |                 | x    |          |            |
+|        |                   | Receive/Handle            | x     |                 |      |          |            |
+|        | Maintenance Tasks |                           |       |                 |      |          |            |
+|        |                   | Set root as admin         | x     |                 |      |          |            |
+|        |                   | New root password         | x     |                 |      |          |            |
+|        |                   | Removed ldap users        | x     | x               |      |          |            |
