@@ -1,3 +1,15 @@
+# Production Image
+
+For ubuntu:
+
+1. ​[Install Docker](https://docs.docker.com/engine/installation/ubuntulinux/)
+2. Install docker-compose: `sudo apt-get install docker-compose`
+3. 
+
+# Development
+
+todo
+
 Follow these steps in order to get a working Docker image with Cryptopus:
 
 1. ​[Install Docker](https://docs.docker.com/engine/installation/ubuntulinux/)
