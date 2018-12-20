@@ -1,6 +1,6 @@
 # Official Docker Image
 
-there's an official build on dockerhub: https://cloud.docker.com/u/puzzle/repository/docker/puzzle/cryptopus
+there's an official build on dockerhub: https://hub.docker.com/r/puzzle/cryptopus/
 
 ## Run with Mysql
 
