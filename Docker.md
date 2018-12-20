@@ -1,4 +1,8 @@
-# Production with Mysql
+# Official Docker Image
+
+there's an official build on dockerhub: https://cloud.docker.com/u/puzzle/repository/docker/puzzle/cryptopus
+
+## Run with Mysql
 
 For ubuntu:
 
@@ -13,7 +17,7 @@ For ubuntu:
 9. `bundle exec rake db:setup`
 10. http://localhost:8080
 
-# Test with Sqlite
+## Run with Sqlite
 
 For ubuntu:
 
@@ -26,6 +30,6 @@ For ubuntu:
 7. `bundle exec rake db:setup`
 8. http://localhost:8080
 
+# Development Image
 
-
-
+coming ...
