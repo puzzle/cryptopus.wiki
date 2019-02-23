@@ -4,8 +4,8 @@ there's an official build on dockerhub: https://hub.docker.com/r/puzzle/cryptopu
 
 |*tag*|*purpose*|*description*|
 |-----|---------|-------------|
-|latest|testing/dev|built from master branch which includes most recent but maybe unstable features|
-|stable|productionbuilt|built from stable branch with most recent tested/stable features|
+|latest|testing / dev|built from master branch which includes most recent but maybe unstable features|
+|stable|production|built from stable branch with most recent tested/stable features|
 
 ## Run with Mysql
 
