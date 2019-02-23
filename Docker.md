@@ -2,6 +2,9 @@
 
 there's an official build on dockerhub: https://hub.docker.com/r/puzzle/cryptopus/
 
+latest: built from master branch which includes most recent but maybe unstable features
+stable: built from stable branch with tested/stable features
+
 ## Run with Mysql
 
 For ubuntu:
