@@ -31,7 +31,7 @@ For ubuntu:
 3. `mkdir -p ~/docker/cryptopus-sqlite && cd ~/docker/cryptopus-sqlite`
 4. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/docker-compose.yml`
 5. `docker-compose up -d`
-6. `docker exec -it cryptopus /bin/bash`
+6. `docker exec -it cryptopus-sqlite /bin/bash`
 7. `bundle exec rake db:setup`
 8. http://localhost:8080
 
