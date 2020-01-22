@@ -8,7 +8,7 @@
 see [rvm.io](https://rvm.io).
 
 ### Install Ruby and the Ruby-Bundler:
-`rvm install 2.2.6`
+`rvm install 2.5`
 
 `gem install bundler`
 
@@ -23,6 +23,7 @@ Build Cryptopus with the bundler:
 `cd cryptopus`
 
 `bundle install`
+
 Create and initialize the database:
 
 `rake db:create`
