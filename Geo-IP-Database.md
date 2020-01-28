@@ -1,3 +1,1 @@
-# Geo IP Database
- 
 Cryptopus includes GeoLite2 data created by MaxMind, available from [https://www.maxmind.com](https://www.maxmind.com). To use this Database a license is required. With this database Cryptopus can block IP's from unwanted country's. The license is freely available on the MaxMind Website. Once a license is acquired, the license-key can be added in the [docker-compose-env](https://github.com/puzzle/cryptopus/blob/master/config/docker/mysql/mysql-prod.env.tmpl) file.
