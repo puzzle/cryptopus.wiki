@@ -1,7 +1,7 @@
 Cryptopus includes GeoLite2 data created by MaxMind, available from [https://www.maxmind.com](https://www.maxmind.com). To use this Database a license is required. With this database Cryptopus can block IP's from unwanted country's. The license is freely available on the MaxMind Website. 
 
 
-Once a license is acquired, the geo ip db can be installed with rake or automagically in Docker.
+Once a license is acquired, the geo ip db can be installed with rake or automatically in Docker.
 
 ### Rake
 1. `$ export GEO_IP_LICENSE_KEY=<license_key>`
