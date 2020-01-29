@@ -10,6 +10,7 @@ Once a license is acquired, the geo ip db can be installed with rake or automagi
 ### Docker
 1. Follow the [Docker wiki](https://github.com/puzzle/cryptopus/wiki/Docker)
 
+### Whitelist
 For the database to work properly country's have to whitelisted, otherwise all non internal IP's will be blocked.
 
 1. `$ rails c`
