@@ -5,7 +5,7 @@ Once a license is acquired, the geo ip db can be installed with rake or automati
 
 ### Rake
 1. `$ export GEO_IP_LICENSE_KEY=<license_key>`
-1. `rake geo:fetch`
+1. `$ rake geo:fetch`
 
 ### Docker
 1. Follow the [Docker wiki](https://github.com/puzzle/cryptopus/wiki/Docker)
