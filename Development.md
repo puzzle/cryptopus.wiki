@@ -46,11 +46,20 @@ user = "root" and password = "password"
 
 # Development Process
 ## Before a Pull Request
-1. Run Rubocop 
+1. Write tests (TDD)
+2. Implementation
+3. Remove all console outputs
+4. Remove unnecessary comments
+5. Remove or translate German comments
+6. Remove dead code
+7. Run Rubocop (code style check) 
 `rake rubocop`
-2. Run all Tests 
+8. Run all Tests 
 `rake`
-3. Update CHANGELOG.md
+9. Manual testing ok?
+10. Update CHANGELOG.md
+11. Comply with Git Workflow (Commit/Push/Rebase)
+12. Travis CI green?
 
 ## Before Release
 1. Check CHANGELOG.md
