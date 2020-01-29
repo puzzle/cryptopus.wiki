@@ -14,6 +14,4 @@ Once a license is acquired, the geo ip db can be installed with rake or automati
 For the database to work properly country's have to whitelisted, otherwise all non internal IP's will be blocked.
 
 1. `$ rails c`
-1. `countrys =  Setting.find_by(key: 'general_country_source_whitelist')`
-1. `countrys.value = ['CH']`
-1. `countrys.save`
+1. `Setting.find_by(key: 'general_country_source_whitelist').update!(value: ['CH'])`
