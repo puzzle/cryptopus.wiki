@@ -33,7 +33,7 @@
 1. Random team-password is created
 2. Team-password is encrypted with Bob's public key
 3. Encrypted password saved as Teammember attribute
-4. If no Root: root will not have access on this Team | if private: admins will not have access on this Team
+4. if private: admins will not have access on this Team
 
 **There will be no passwords in the model Team**
 
