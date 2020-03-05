@@ -16,6 +16,12 @@
 |User Bob|An example user named Bob|
 |User Alice|An example user named Alice|
 
+## Encryption technologies
+
+|What|Keylength|
+|RSA Keys|RSA 2048|
+|Team Password|AES 256|
+
 
 ## Create new User
 
