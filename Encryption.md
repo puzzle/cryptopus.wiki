@@ -7,7 +7,7 @@
 |private_key encrypted|Private RSA key encrypted with user's password|
 |private_key|Unencrypted private RSA key to decrypt team passwords|
 |public_key|Public RSA key to encrypt team passwords|
-|Clear-text team-password|Password from team as clear-text|
+|Clear-text team-password|Password from team as clear-text. Password is a randomly generated AES-256 key|
 |Encrypted team-password|Team-password encrypted with public RSA key|
 |Clear-text account data|account data(password, username, attachment) as clear-text|
 |Clear-text account data|account data(password, username, attachment) encrypted with public with teampassword|
