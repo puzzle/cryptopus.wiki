@@ -19,6 +19,7 @@
 ## Encryption technologies
 
 |What|Keylength|
+|:------------|:-----------------|
 |RSA Keys|RSA 2048|
 |Team Password|AES 256|
 
