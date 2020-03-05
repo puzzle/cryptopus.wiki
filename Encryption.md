@@ -30,7 +30,7 @@
 
 ![Create New Team work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_create_team.png)
 
-1. Random team-password is created
+1. Random AES-256 key is generated as team-password
 2. Team-password is encrypted with Bob's public key
 3. Encrypted password saved as Teammember attribute
 4. if private: admins will not have access on this Team
