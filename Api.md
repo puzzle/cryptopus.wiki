@@ -50,7 +50,12 @@ Besides manually clicking in the profile page, it is possible to access your api
 # Account
 Accounts can be updated through the Api. Therefore you need to be in the Team in which the account belongs to and you need to know the :id of the account.<br>
 
+**Avoid giving the Query in the URL** like this:<br>
 PATCH /api/accounts/:id?QUERY<br>
+
+Basic cURL request from Command line:
+
+curl -X PATCH -d "account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer" --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' --header 'Authorization-User: YOUR_AUTH_USER' --url 'http://localhost:3000/api/accounts/1'
 
 The QUERY needs to look similar this:<br>
 e.g. account%5Baccountname%5D=Bob+Meyer&account%5Btag%5D=taggy<br>
@@ -74,12 +79,13 @@ Nevertheless, in case you want to work with curl, you can find examples here:
 ### Requests using cURL
 
 This in an Example for an update call:
-curl --request PATCH --url 'http://localhost:3000/api/accounts/1?account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer' 
+curl --request PATCH --url 'http://localhost:3000/api/accounts/1' 
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' 
 --header 'Authorization-User: YOUR_AUTH_USER'
+--data 'account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer'
 
 Use this for a GET:
-curl --request PATCH --url 'http://localhost:3000/api/accounts/1?account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer' 
+curl --request GET --url 'http://localhost:3000/api/accounts/1' 
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' 
 --header 'Authorization-User: YOUR_AUTH_USER'
 
