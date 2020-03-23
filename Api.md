@@ -50,13 +50,13 @@ PATCH /api/accounts/:id?QUERY<br>
 
 
 **If you prefer sending the data in the JSON format, follow these steps:**
-1. Add the required headers to the cURL as follows:
---header 'Accept: application/json' 
+1. Add the required headers to the cURL as follows:<br>
+--header 'Accept: application/json' <br>
 --header 'Content-Type: application/json'
 
 2. Change the format that it matches the JSON 
 In addition to this, you are ready to send a Request in the JSON format. 
-The cURL for a PATCH request could look like this:
+The cURL for a PATCH request could look like this:<br>
 curl --request PATCH 'localhost:3000/api/accounts/1' --header 'Authorization-User: YOUR_AUTH_USER' --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' --header 'Accept: application/json' --header 'Content-Type: application/json' --data '{"account": {"accountname": "Bob Meyer"}}'
 
 
