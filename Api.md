@@ -49,7 +49,7 @@ Accounts can be updated through the Api. Therefore you need to be in the Team in
 PATCH /api/accounts/:id?QUERY<br>
 
 
-** If you prefer sending the data in the JSON format, follow these steps:**
+**If you prefer sending the data in the JSON format, follow these steps:**
 1. Add the required headers to the cURL as follows:
 --header 'Accept: application/json' 
 --header 'Content-Type: application/json'
