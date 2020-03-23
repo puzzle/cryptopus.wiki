@@ -16,11 +16,6 @@ This new api user does not have any rights yet. You have to enable him for every
 2. Switch to the tab 'Api-Users'.
 3. Toggle 'Enabled'.
 
-# Query
-If you want to create the query from a Hash, you have to open irb and then enter your hash which might be just like this one above. The important thing is to call the .to_query Method on your Hash. This makes a query out of it.<br>
-
-{"account"=>{"accountname"=>"Bob Meyer", "tag"=>"taggy"}}**.to_query**<br><br>
-
 # Accessible Routes
 
 Lock an ApiUser by id: 		/api/api_users/1/lock     (GET)
@@ -53,8 +48,19 @@ Accounts can be updated through the Api. Therefore you need to be in the Team in
 **Avoid giving the Query in the URL** like this:<br>
 PATCH /api/accounts/:id?QUERY<br>
 
-Basic cURL request from Command line:
 
+** If you prefer sending the data in the JSON format, follow these steps:
+1. Add the required headers to the cURL as follows:
+--header 'Accept: application/json' 
+--header 'Content-Type: application/json'
+
+2. Change the format that it matches the JSON 
+In addition to this, you are ready to send a Request in the JSON format. 
+The cURL for a PATCH request could look like this:
+curl --request PATCH 'localhost:3000/api/accounts/1' --header 'Authorization-User: YOUR_AUTH_USER' --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' --header 'Accept: application/json' --header 'Content-Type: application/json' --data '{"account": {"accountname": "Bob Meyer"}}'
+
+
+Basic cURL request from Command line:
 curl -X PATCH -d "account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer" --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' --header 'Authorization-User: YOUR_AUTH_USER' --url 'http://localhost:3000/api/accounts/1'
 
 The QUERY needs to look similar this:<br>
