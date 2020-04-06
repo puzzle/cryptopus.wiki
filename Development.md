@@ -36,7 +36,7 @@ Start the Rails server:
 
 `rails s`
 
-Browse to https://localhost:3000 and login with default credentials:
+Browse to http://localhost:3000 and login with default credentials:
 
 user = "root" and password = "password"
 
