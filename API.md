@@ -92,8 +92,8 @@ In the Background is equal to this:
 The API user can connect to the following endpoint: `/api/accounts`
 Options are:
 
-1. /api/accounts?q=QUERY
-2. /api/accounts?tag=TAG
+1. `/api/accounts?q=QUERY`
+2. `/api/accounts?tag=TAG`
 
 We recommend to use Postman to test the requests. 
 
