@@ -81,7 +81,7 @@ curl -X PATCH -d "account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer" \
 
 The QUERY needs to look similar this, e.g.:
 
-`account%5Baccountname%5D=Bob+Meyer&account%5Btag%5D=taggy`
+`account?account_name=Bob+Meyer&account_tag=taggy`
 
 In the Background is equal to this:
 
@@ -109,7 +109,7 @@ curl --request PATCH --url 'http://localhost:3000/api/accounts/1' \
 --data 'account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer'
 ```
 
-Use this for a GET:
+Use this for a GET request:
 
 ```sh
 curl --request GET --url 'http://localhost:3000/api/accounts/1' \
