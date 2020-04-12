@@ -95,7 +95,7 @@ Options are:
 1. `/api/accounts?q=QUERY`
 2. `/api/accounts?tag=TAG`
 
-We recommend to use Postman to test the requests. 
+We recommend to use [Postman](https://www.postman.com/) to test the requests. 
 
 Nevertheless, in case you want to work with curl, you can find examples here:
 
