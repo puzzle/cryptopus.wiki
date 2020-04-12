@@ -1,16 +1,16 @@
 It is now possible to connect with Cryptopus via an API User.
 
-This API User is personalized and able to query all Accounts it is enabled in for either a name or a tag.
+This API-User is personalized and able to query all accounts it is enabled in for either a name or a tag.
 
-## Creating an API User
+## Creating an API-User
 
 1. Go to your Profile Page (click on your name to the top right).
 2. Switch to the tab 'API-Users'.
 3. Press the button 'New'.
 
-This new API user does not have any rights yet. You have to enable him for every Team you want him to have access to.
+This new API-User does not have any rights yet. You have to enable him for every team you want him to have access to.
 
-## Give rights to the API user
+## Give rights to the API-User
 
 1. Go to the page of the team for which you want to enable the API user.
 2. Switch to the tab 'API-Users'.
@@ -35,7 +35,8 @@ You need to set the following headers in your request:
 **Important: The token has to be base64 encoded.**
 
 ## API-User
-Besides manually clicking in the profile page, it is possible to access your API users via your usual username and password. But keep in mind, these ones are user specific! This requires you to set the same headers as above and enables you to connect to 
+
+Besides manually clicking in the profile page, it is possible to access your API-Users via your usual username and password. But keep in mind, these ones are user specific! This requires you to set the same headers as above and enables you to connect to 
 
 - Retrieve all API users: `GET /api/api_users`
 - Get an API user by ID: `GET /api/api_users/:id`
@@ -43,7 +44,7 @@ Besides manually clicking in the profile page, it is possible to access your API
 
 ## Account
 
-Accounts can be updated through the API. Therefore you need to be in the Team in which the account belongs to and you need to know the :id of the account.
+Accounts can be updated through the API. Therefore you need to be in the team in which the account belongs to and you need to know the :id of the account.
 
 **Avoid giving the Query in the URL** like this: `PATCH /api/accounts/:id?QUERY`
 
@@ -88,7 +89,7 @@ In the Background is equal to this:
 
 ## Query Cryptopus with the API user
 
-The API user can connect to the following endpoint: /api/accounts
+The API user can connect to the following endpoint: `/api/accounts`
 Options are:
 
 1. /api/accounts?q=QUERY
@@ -100,7 +101,7 @@ Nevertheless, in case you want to work with curl, you can find examples here:
 
 ### Requests using cURL
 
-This in an Example for an update call:
+This in an example for an update call:
 ```sh
 curl --request PATCH --url 'http://localhost:3000/api/accounts/1' \
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' \ 
@@ -116,13 +117,13 @@ curl --request GET --url 'http://localhost:3000/api/accounts/1' \
 --header 'Authorization-User: YOUR_AUTH_USER'
 ```
 
-Keep in mind that your you'll find the Auth credentials on your name tab, in the Application.
+Keep in mind that your you'll find the auth credentials on your name tab, in the application.
 
-If you don't give any option, Cryptopus will return all Accounts the API user has permission to.
+If you don't give any option, Cryptopus will return all accounts the API user has permission to.
 
 ## API users token renewal
 
-With `/api/api_users/:id/token`, you renew an api user. <br>
+With `/api/api_users/:id/token`, you renew an API user.
 
 A renewal will mean, that the API user will now again be valid for a certain time-span (see on your profile page)
 Additionally, if he was locked, the renewal will unlock him again.
