@@ -7,10 +7,20 @@
 
 see [rvm.io](https://rvm.io).
 
-### Install Ruby and the Ruby-Bundler:
+### Install NVM (Node Version Manager):
+
+see [NVM](https://github.com/creationix/nvm)
+
+### Install Yarn:
+
+see [Yarn](https://classic.yarnpkg.com/en/docs/install)
+
+### Install Ruby, Ruby-Bundler and Node:
 `rvm install 2.5`
 
 `gem install bundler`
+
+`nvm install 10.13.0`
 
 ### Cryptopus
 
@@ -31,6 +41,8 @@ Create and initialize the database:
 `rake db:setup`
 
 `rake geo:fetch`
+
+`yarn`
 
 Start the Rails server:
 
