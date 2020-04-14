@@ -36,6 +36,8 @@ Create and initialize the database:
 
 `rake geo:fetch`
 
+Install Frontend dependencies:
+
 `yarn`
 
 Start the Rails server:
