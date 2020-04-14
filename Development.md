@@ -3,17 +3,11 @@
 ### Install the database and dependencies using this command (Ubuntu):
 `sudo apt-get install sqlite3 mysql-client libmysqlclient-dev libqtwebkit-dev`
 
-### Install RVM (Ruby Version Manager):
+### Prerequisites:
 
-see [rvm.io](https://rvm.io).
-
-### Install NVM (Node Version Manager):
-
-see [NVM](https://github.com/creationix/nvm)
-
-### Install Yarn:
-
-see [Yarn](https://classic.yarnpkg.com/en/docs/install)
+* [RVM](https://rvm.io)
+* [NVM](https://github.com/creationix/nvm)
+* [Yarn](https://classic.yarnpkg.com/en/docs/install)
 
 ### Install Ruby, Ruby-Bundler and Node:
 `rvm install 2.5`
