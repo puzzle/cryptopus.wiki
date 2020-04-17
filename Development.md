@@ -48,6 +48,17 @@ Browse to http://localhost:3000 and login with default credentials:
 
 user = "root" and password = "password"
 
+### Ember Frontend
+
+Navigate to the frontend folder and install dependencies:
+
+`cd frontend`
+
+`yarn install`
+
+Start the ember server:
+
+`yarn start`
 
 ***
 
