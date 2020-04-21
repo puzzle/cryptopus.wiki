@@ -45,7 +45,7 @@ Every User can create a new Team
 |**User Model**|Actions           | Attributes                | Admin |  Conf Admin                                           | User |
 |-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
 |             | Create            |                           |   x   | x                                                     |      |
-|             | Delete            |                           |   x   | x (on)ly non-admins or admins whose LDAP has been deleted |      |
+|             | Delete            |                           |   x   | x (only non-admins or admins whose LDAP has been deleted |      |
 |             | Edit              | Firstname                 |   x   | x (only of non-admins)                                       |      |
 |             |                   | Lastname                  |   x   | x (only of non-admins)                                       |      |
 |             |                   | Username                  |   x   |                                                       |      |
@@ -58,7 +58,7 @@ Every User can create a new Team
 <br/>
 
 |**Team Model**| Actions                   |Admin  |Conf Admin       | User | Api User | Any Role if Teammember |
-|--------------|---------------------------|-------|-----------------|------|----------|------------|
+|--------------|---------------------------|:-------:|:-----------------:|:------:|:----------:|:------------:|
 |public        |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
 |              | Create                    | x     |                 |      |          | x          |
@@ -71,7 +71,7 @@ Every User can create a new Team
 |private       |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
 |              | Create                    |       |                 |      |          | x          |
-|              | Delete                    | (x)     | (only if there's just one user left)               |      |          | x          |
+|              | Delete                    | (x)     | x (only if there's just one user left)               |      |          | x          |
 |              | Add member                |       |                 |      |          | x          |
 |              | Remove Member             |       |                 |      |          | x          |
 |              | Add Group                 |       |                 |      |          | x          |
@@ -84,7 +84,7 @@ Every User can create a new Team
 <br/>
 <br/>
 
-| Account Model | Actions           | Any role if Teammember |
+| Account Model | Actions           | Any Role if Teammember |
 |---------------|-------------------|:----------------:|
 |               | Create            |       x        |
 |               | Delete            |       x        |
@@ -94,8 +94,8 @@ Every User can create a new Team
 <br/>
 <br/>
 
-| Admin Tasks |                   |                           | Admin |  conf_admin     | User |
-|-------------|-------------------|---------------------------|-------|-----------------|------|
+| Admin Tasks |                   |                           | Admin |  Conf Admin     | User |
+|-------------|-------------------|---------------------------|:-------:|:-----------------:|:------:|
 |             | Change Password   |                           | x     | x               | x    |
 |             | Settings          | Update                    | x     | x               |      |
 |             | Recrypt Requests  |                           |       |                 |      |
