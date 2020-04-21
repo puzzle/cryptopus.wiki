@@ -62,7 +62,7 @@ Every User can create a new Team
 |public        |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
 |              | Create                    | x     |                 |      |          | x          |
-|              | Delete                    | x     | x (only if there's just one user left)               |      |          |            |
+|              | Delete                    | x     | x <br>(only if there's just one user left)               |      |          |            |
 |              | Add member                | x     |                 |      |          | x          |
 |              | Remove Member             | x     |                 |      |          | x          |
 |              | Add Group                 | x     |                 |      |          | x          |
@@ -71,7 +71,7 @@ Every User can create a new Team
 |private       |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
 |              | Create                    |       |                 |      |          | x          |
-|              | Delete                    | (x)     | x (only if there's just one user left)               |      |          | x          |
+|              | Delete                    | (x)     | x <br>(only if there's just one user left)               |      |          | x          |
 |              | Add member                |       |                 |      |          | x          |
 |              | Remove Member             |       |                 |      |          | x          |
 |              | Add Group                 |       |                 |      |          | x          |
