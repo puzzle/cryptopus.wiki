@@ -89,7 +89,6 @@ Every User can create a new Team
 |               | Create            |       x        |
 |               | Delete            |       x        |
 |               | Update            |       x        | x
-|               | Move              |       x        |
 
 <br/>
 <br/>
