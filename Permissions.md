@@ -77,9 +77,9 @@ Every User can create a new Team
 |              | Add Group                 |       |                 |      |          | x          |
 |              | Edit Group                |       |                 |      |          | x          |
 |              | Remove Group              |       |                 |      |          | x          |
-|              | Show Team                 | if teammember      | if teammember   | if teammember     | if enabled for team and user human teammember         | x          |
-|              | Show Group                | if teammember      | if teammember  | if teammember     | if enabled for team and user human teammember          | x          |
-|              | Show Account              | if teammember      | if teammember| if teammember    | if enabled for team and user human teammember         | x          |
+|              | Show Team                 |       |                 |      | if enabled for team and user human teammember         | x          |
+|              | Show Group                |       |   |             | if enabled for team and user human teammember          | x          |
+|              | Show Account              |       |                 |      | if enabled for team and user human teammember         | x          |
 
 <br/>
 <br/>
