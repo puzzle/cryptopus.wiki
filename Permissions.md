@@ -84,12 +84,12 @@ Every User can create a new Team
 <br/>
 <br/>
 
-| Account Model | Actions           | Teammember     |Teamadmin         |
-|---------------|-------------------|----------------|------------------|
-|               | Create            |       x        |        x         |
-|               | Delete            |       x        |        x         | 
-|               | Update            |       x        |        x         |
-|               | Move              |       x        |        x         |
+| Account Model | Actions           | Any role if Teammember |
+|---------------|-------------------|:----------------:|
+|               | Create            |       x        |
+|               | Delete            |       x        |
+|               | Update            |       x        |
+|               | Move              |       x        |
 
 <br/>
 <br/>
