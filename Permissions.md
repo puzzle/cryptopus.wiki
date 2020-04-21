@@ -43,7 +43,7 @@ Every User can create a new Team
 2. Teamadmin
 
 |**User Model**|Actions           | Attributes                | Admin |  conf_admin                                           | User |
-|-------------|-------------------|---------------------------|-------|-------------------------------------------------------|------|
+|-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
 |             | Create            |                           |   x   | x                                                     |      |
 |             | Delete            |                           |   x   | only non-admins or admins whose LDAP has been deleted |      |
 |             | Edit              | Firstname                 |   x   | x (only of non-admins)                                       |      |
