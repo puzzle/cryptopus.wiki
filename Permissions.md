@@ -84,13 +84,22 @@ Every User can create a new Team
 <br/>
 <br/>
 
-| Account Model | Actions           | Any Role if Teammember |
+| Group Model   | Actions           | Any Role if Teammember |
 |---------------|-------------------|:----------------:|
 |               | Create            |       x        |
 |               | Delete            |       x        |
 |               | Update            |       x        |
 |               | Move              |       x        |
 
+<br/>
+<br/>
+
+| Account Model | Actions           | Any Role if Teammember |
+|---------------|-------------------|:----------------:|
+|               | Create            |       x        |
+|               | Delete            |       x        |
+|               | Update            |       x        |
+|               | Move              |       x        |
 <br/>
 <br/>
 
