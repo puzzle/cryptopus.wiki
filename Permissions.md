@@ -42,7 +42,7 @@ Every User can create a new Team
 1. Teammember
 2. Teamadmin
 
-|**User Model**|Actions           | Attributes                | Admin |  conf_admin                                           | User |
+|**User Model**|Actions           | Attributes                | Admin |  Conf Admin                                           | User |
 |-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
 |             | Create            |                           |   x   | x                                                     |      |
 |             | Delete            |                           |   x   | x (on)ly non-admins or admins whose LDAP has been deleted |      |
@@ -57,7 +57,7 @@ Every User can create a new Team
 <br/>
 <br/>
 
-|**Team Model**| Actions                   |Admin  |conf_admin       | User | Api User | Teammember |
+|**Team Model**| Actions                   |Admin  |Conf Admin       | User | Api User | Teammember |
 |--------------|---------------------------|-------|-----------------|------|----------|------------|
 |public        |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
@@ -89,6 +89,7 @@ Every User can create a new Team
 |               | Create            |       x        |        x         |
 |               | Delete            |       x        |        x         | 
 |               | Update            |       x        |        x         |
+|               | Move              |       x        |        x         |
 
 <br/>
 <br/>
