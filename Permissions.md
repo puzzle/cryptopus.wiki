@@ -99,6 +99,7 @@ Every User can create a new Team
 |               | Delete            |       x        |
 |               | Update            |       x        | x
 |               | Move              |       x        |
+|               | Item Managing     |       x        |
 <br/>
 <br/>
 
