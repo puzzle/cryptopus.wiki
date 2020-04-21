@@ -57,7 +57,7 @@ Every User can create a new Team
 <br/>
 <br/>
 
-|**Team Model**| Actions                   |Admin  |Conf Admin       | User | Api User | Teammember |
+|**Team Model**| Actions                   |Admin  |Conf Admin       | User | Api User | Any Role if Teammember |
 |--------------|---------------------------|-------|-----------------|------|----------|------------|
 |public        |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
