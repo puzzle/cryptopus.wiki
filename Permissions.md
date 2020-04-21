@@ -45,9 +45,9 @@ Every User can create a new Team
 |**User Model**|Actions           | Attributes                | Admin |  Conf Admin                                           | User |
 |-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
 |             | Create            |                           |   x   | x                                                     |      |
-|             | Delete            |                           |   x   | x (only non-admins or admins whose LDAP has been deleted |      |
-|             | Edit              | Firstname                 |   x   | x (only of non-admins)                                       |      |
-|             |                   | Lastname                  |   x   | x (only of non-admins)                                       |      |
+|             | Delete            |                           |   x   | x <br>(only non-admins or admins whose LDAP has been deleted |      |
+|             | Edit              | Firstname                 |   x   | x <br>(only of non-admins)                                       |      |
+|             |                   | Lastname                  |   x   | x <br>(only of non-admins)                                       |      |
 |             |                   | Username                  |   x   |                                                       |      |
 |             |                   | Password                  |   x   |                                                       |      |
 |             | Make Admin        |                           |   x   |                                                       |      |
