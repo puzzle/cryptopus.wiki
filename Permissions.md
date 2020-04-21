@@ -94,11 +94,11 @@ Every User can create a new Team
 <br/>
 <br/>
 
-| Account Model | Actions           | Admin/Config Admin/User if Teammember | API User
+| Account Model | Actions           | Admin/Config Admin/User if Teammember | API User |
 |---------------|-------------------|:----------------:|:----------------:|
 |               | Create            |       x        | 
 |               | Delete            |       x        |
-|               | Update            |       x        |
+|               | Update            |       x        | x
 |               | Move              |       x        |
 <br/>
 <br/>
