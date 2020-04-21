@@ -45,7 +45,7 @@ Every User can create a new Team
 |**User Model**|Actions           | Attributes                | Admin |  conf_admin                                           | User |
 |-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
 |             | Create            |                           |   x   | x                                                     |      |
-|             | Delete            |                           |   x   | only non-admins or admins whose LDAP has been deleted |      |
+|             | Delete            |                           |   x   | x (on)ly non-admins or admins whose LDAP has been deleted |      |
 |             | Edit              | Firstname                 |   x   | x (only of non-admins)                                       |      |
 |             |                   | Lastname                  |   x   | x (only of non-admins)                                       |      |
 |             |                   | Username                  |   x   |                                                       |      |
@@ -62,7 +62,7 @@ Every User can create a new Team
 |public        |                           |       |                 |      |          |            |
 |              | List in admin/teams       | x     | x               |      |          |            |
 |              | Create                    | x     |                 |      |          | x          |
-|              | Delete                    | x     | only if there's just one user left               |      |          |            |
+|              | Delete                    | x     | x (only if there's just one user left)               |      |          |            |
 |              | Add member                | x     |                 |      |          | x          |
 |              | Remove Member             | x     |                 |      |          | x          |
 |              | Add Group                 | x     |                 |      |          | x          |
