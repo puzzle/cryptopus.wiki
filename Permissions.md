@@ -88,15 +88,15 @@ Every User can create a new Team
 |---------------|-------------------|:----------------:|
 |               | Create            |       x        |
 |               | Delete            |       x        |
-|               | Update            |       x        |
+|               | Update            |       x        | x
 |               | Move              |       x        |
 
 <br/>
 <br/>
 
-| Account Model | Actions           | Any Role if Teammember |
-|---------------|-------------------|:----------------:|
-|               | Create            |       x        |
+| Account Model | Actions           | Admin/Config Admin/User if Teammember | API User
+|---------------|-------------------|:----------------:|:----------------:|
+|               | Create            |       x        | 
 |               | Delete            |       x        |
 |               | Update            |       x        |
 |               | Move              |       x        |
