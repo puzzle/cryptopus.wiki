@@ -12,12 +12,12 @@ Admins are automatically Teammembers of any public Team, however Conf Admins are
 
 |                |Admin | Conf Admin | User | Teammember  |
 |----------------|:-----:|:----------:|:----:|:----------:|
-| Create Team pub|   X   |      X?    |   X  |            |
+| Create Team pub|   X   |      X     |   X  |            |
 | Update Team pub|   X   |            |      |      X     |        
-| Delete Team pub|   X   |     (X)    |      |      empty?     |
-| Create Team prv|   X   |      X?    |   X  |            |
+| Delete Team pub|   X   |     (X)    |      |     (X)    |
+| Create Team prv|   X   |      X     |   X  |            |
 | Update Team prv|       |            |      |      X     |
-| Delete Team prv|   X?  |     (X)    |      |      X     |
+| Delete Team prv|       |     (X)    |      |      X     |
 | Create Group   |   X   |            |      |      X     |
 | Update Group   |   X   |            |      |      X     |
 | Delete Group   |   X   |            |      |      X     |
