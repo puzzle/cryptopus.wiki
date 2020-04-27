@@ -53,7 +53,7 @@
 (X) = same as above and User whose LDAP has been deleted
 
 ### Additional information: <br/>
-Admins can Update or Delete a Team even if they're not Teammember of a public Team, not of private Team.
+Admins can Update or Delete a public Team even if they're not Teammember of it, however not for private Teams.
 
 Conf Admin can delete Team but Only if he is the last teammember.
 
