@@ -1,116 +1,86 @@
-Here you can see which user can do what.
+# These are the defined Permissions in Cryptopus
+## General Rules
 
-### Create/Delete User
+|                |Admin | Conf Admin | User | Teammember | API User |
+|----------------|:-----:|:----------:|:----:|:----------:|:--------:|
+| Create Team pub|   X   |            |   X  |            |          |
+| Update Team pub|   X   |            |      |      X     |          |            
+| Delete Team pub|   X   |     (X)    |      |      X     |          |
+| Create Team prv|   X   |            |   X  |            |          |
+| Update Team prv|       |            |      |      X     |          |            
+| Delete Team prv|       |     (X)    |      |      X     |          |
+| Create Group   |   X   |            |      |      X     |          |
+| Update Group   |   X   |            |      |      X     |          |            
+| Delete Group   |   X   |            |      |      X     |          |
+| Create Account |   X   |            |      |      X     |          |
+| Move Account   |   X   |            |      |      X     |          |
+| Update Account |   X   |            |      |      X     |          |            
+| Delete Account |   X   |            |      |      X     |          |
+| Create Item    |   X   |            |      |            |          |
+| Update Item    |   X   |            |      |      X     |          |            
+| Delete Item    |   X   |            |      |      X     |          |
 
-1. Root
-2. Admin
+*pub = public <br/>
+*prv = private
 
-### Update User
+### Even more Important Permissions
+|                      | Admin | Conf Admin | User | Teammember | API User |
+|----------------------|:-----:|:----------:|:----:|:----------:|:--------:|
+| Add Teammember pub   |   X   |            |   X  |            |          |
+| Remove Teammember pub|   X   |            |      |      X     |          |  
+| Add Teammember prv   |       |            |      |      X     |          |
+| Remove Teammember prv|       |            |      |      X     |          |
+| Add Group pub        |   X   |            |   X  |            |          |
+| Remove Group pub     |   X   |            |      |      X     |          |  
+| Add Group prv        |       |            |      |      X     |          |
+| Remove Group prv     |       |            |      |      X     |          |
 
-1. Root
-2. Admin
-3. DB_Users can change own password
+## User Configuration
+|                 | Admin | Conf Admin |
+|-----------------|:-----:|:----------:|
+| Create User     |   X   |     (X)    |
+| Delete User     |   X   |     (x)    |
+| Edit Firstname  |   X   |     (x)    |
+| Edit Lastname   |   X   |     (x)    |
+| Edit Username   |   X   |            |
+| Edit Password   |   X   |            |
+| Make Conf Admin |   X   |            |
+| Make Admin      |   X   |      X     |
+| Unlock          |   X   |      X     |
 
-### Create Team
+(x) = only if selected User is not Admin
 
-Every User can create a new Team
+(X) = same as above and User whose LDAP has been deleted
 
-### Update Team
+### Additional information: <br/>
+Admins can Update or Delete a Team even if they're not Teammember of a public Team, not of private Team.
 
-1. Teammember
-2. Teamadmin
+Conf Admin can delete Team but Only if he is the last teammember.
 
-### Delete Team
+## Admin Settings
 
-1. Admin
-2. Root
+|                         | Admin | Conf Admin | User |
+|-------------------------|:-----:|:----------:|:----:|
+|Change Password          |   X   |     X      |      |
+|Change own Password      |   X   |     X      |   X  |
+|Update Settings          |   X   |     X      |      |
+|Send Recrypt Requests    |   X   |            |      |
+|Send own Recrypt Requests|   X   |            |   X  |
+|Recieve Recrypt Requests |   X   |            |      |
+|Handle Recrypt Requests  |   X   |            |      |
+|New Root Password MT     |   X   |            |      |
+|Removed LDAP Users MT    |   X   |            |      |
 
-**Root and Admin can also delete teams if they are no Teammember**
+*MT = Maintenance Task
 
-### Add/Remove Teammember
+### Additional information: <br/>
+Maintenance Tasks are only executable by Admins.
 
-1. Teammember
-2. Teamadmin
+## API
+Cryptopus features an API. There are the Permissions defined as Follows.  
 
-### Create/Delete/Update Group
+Key Permissions:
 
-1. Teammember
-2. Teamadmin
-
-### Create/Delete/Update Account
-
-1. Teammember
-2. Teamadmin
-
-|**User Model**|Actions           | Attributes                | Admin |  Conf Admin                                           | User |
-|-------------|-------------------|---------------------------|:-------:|:-------------------------------------------------------:|:------:|
-|             | Create            |                           |   x   | x                                                     |      |
-|             | Delete            |                           |   x   | x <br>(only non-admins or admins whose LDAP has been deleted |      |
-|             | Edit              | Firstname                 |   x   | x <br>(only of non-admins)                                       |      |
-|             |                   | Lastname                  |   x   | x <br>(only of non-admins)                                       |      |
-|             |                   | Username                  |   x   |                                                       |      |
-|             |                   | Password                  |   x   |                                                       |      |
-|             | Make Admin        |                           |   x   |                                                       |      |
-|             | Make ConfAdmin    |                           |   x   |      x                                                |      |
-|             | Unlock            |                           |   x   |      x                                                |      |
-
-<br/>
-<br/>
-
-|**Team Model**| Actions                   |Admin  |Conf Admin       | User | Api User | Any Role if Teammember |
-|--------------|---------------------------|:-------:|:-----------------:|:------:|:----------:|:------------:|
-|public        |                           |       |                 |      |          |            |
-|              | List in admin/teams       | x     | x               |      |          |            |
-|              | Create                    | x     |                 |      |          | x          |
-|              | Delete                    | x     | x <br>(only if just one user left)               |      |          |            |
-|              | Add member                | x     |                 |      |          | x          |
-|              | Remove Member             | x     |                 |      |          | x          |
-|              | Add Group                 | x     |                 |      |          | x          |
-|              | Edit Group                | x     |                 |      |          | x          |
-|              | Remove Group              | x     |                 |      |          | x          |
-|private       |                           |       |                 |      |          |            |
-|              | List in admin/teams       | x     | x               |      |          |            |
-|              | Create                    |       |                 |      |          | x          |
-|              | Delete                    | (x)     | x <br>(only if just one user left)               |      |          | x          |
-|              | Add member                |       |                 |      |          | x          |
-|              | Remove Member             |       |                 |      |          | x          |
-|              | Add Group                 |       |                 |      |          | x          |
-|              | Edit Group                |       |                 |      |          | x          |
-|              | Remove Group              |       |                 |      |          | x          |
-|              | Show Team                 |       |                 |      | if enabled for team and user human teammember         | x          |
-|              | Show Group                |       |   |             | if enabled for team and user human teammember          | x          |
-|              | Show Account              |       |                 |      | if enabled for team and user human teammember         | x          |
-
-<br/>
-<br/>
-
-| Group Model   | Actions           | Any Role if Teammember |
-|---------------|-------------------|:----------------:|
-|               | Create            |       x        |
-|               | Delete            |       x        |
-|               | Update            |       x        | x
-
-<br/>
-<br/>
-
-| Account Model | Actions           | Admin/Config Admin/User if Teammember | API User |
-|---------------|-------------------|:----------------:|:----------------:|
-|               | Create            |       x        | 
-|               | Delete            |       x        |
-|               | Update            |       x        | x
-|               | Move              |       x        |
-|               | Item Managing     |       x        |
-<br/>
-<br/>
-
-| Admin Tasks |                   |                           | Admin |  Conf Admin     | User |
-|-------------|-------------------|---------------------------|:-------:|:-----------------:|:------:|
-|             | Change Password   |                           | x     | x               | x<br> (his own)    |
-|             | Settings          | Update                    | x     | x               |      |
-|             | Recrypt Requests  |                           |       |                 |      |
-|             |                   | Send                      | x     |                 | x <br> (his own)   |
-|             |                   | Receive/Handle            | x     |                 |      |
-|             | Maintenance Tasks |                           |       |                 |      | 
-|             |                   | Set root as admin         | x     |                 |      |
-|             |                   | New root password         | x     |                 |      |
-|             |                   | Removed ldap users        | x     | x               |      |
+Update Account <br/>
+Create Account <br/> 
+Delete Account <br/>
