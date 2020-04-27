@@ -4,6 +4,8 @@ The Permissions are defined by the Development Team of Cryptopus.
 
 In our opinion, the Permissions are given in the best way as they are right now. Take a closer look to understand them better!
 
+There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. Each of them can be member of a team and if so, can edit their team like defined as following.
+
 ## General Rules
 
 |                |Admin | Conf Admin | User | Teammember  |
@@ -61,7 +63,7 @@ In our opinion, the Permissions are given in the best way as they are right now.
 ### Additional information: <br/>
 Admins can Update or Delete a public Team even if they're not Teammember of it, however not for private Teams.
 
-Conf Admin can delete Team but Only if he is the last teammember.
+Conf-Admin can delete a Team only if he is the last Teammember.
 
 ## Admin Settings
 
@@ -83,7 +85,7 @@ Conf Admin can delete Team but Only if he is the last teammember.
 Maintenance Tasks are only executable by Admins.
 
 ## API
-Cryptopus features an API. There are the Permissions defined as Follows.  
+Cryptopus features an API. There are the Permissions defined as follows.  
 
 Key Permissions:
 
