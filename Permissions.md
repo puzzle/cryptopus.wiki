@@ -56,7 +56,7 @@ In our opinion, the Permissions are given in the best way as they are right now.
 
 *NA = only if selected User is not Admin
 
-* same as above and User whose LDAP has been deleted
+\* same as above and User whose LDAP has been deleted
 
 ### Additional information: <br/>
 Admins can Update or Delete a public Team even if they're not Teammember of it, however not for private Teams.
