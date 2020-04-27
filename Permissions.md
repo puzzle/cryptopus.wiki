@@ -4,18 +4,20 @@ The Permissions are defined by the Development Team of Cryptopus.
 
 In our opinion, the Permissions are given in the best way as they are right now. Take a closer look to understand them better!
 
-There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. Each of them can be member of a team and if so, can edit their team like defined as following.
+There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. Each of them can be member of a team and if so, can edit their team like defined in the Teammembers column.
+
+Admins are automatically Teammembers of any public Team, however Conf Admins are not.
 
 ## General Rules
 
 |                |Admin | Conf Admin | User | Teammember  |
 |----------------|:-----:|:----------:|:----:|:----------:|
-| Create Team pub|   X   |            |   X  |            |
+| Create Team pub|   X   |      X?    |   X  |            |
 | Update Team pub|   X   |            |      |      X     |        
-| Delete Team pub|   X   |     (X)    |      |      X     |
-| Create Team prv|   X   |            |   X  |            |
+| Delete Team pub|   X   |     (X)    |      |      empty?     |
+| Create Team prv|   X   |      X?    |   X  |            |
 | Update Team prv|       |            |      |      X     |
-| Delete Team prv|       |     (X)    |      |      X     |
+| Delete Team prv|   X?  |     (X)    |      |      X     |
 | Create Group   |   X   |            |      |      X     |
 | Update Group   |   X   |            |      |      X     |
 | Delete Group   |   X   |            |      |      X     |
@@ -34,7 +36,7 @@ There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. 
 ### Even more Important Permissions
 |                      | Admin | Conf Admin | User | Teammember |
 |----------------------|:-----:|:----------:|:----:|:----------:|
-| Add Teammember pub   |   X   |            |   X  |            |
+| Add Teammember pub   |   X   |            |   X  |      X?    |
 | Remove Teammember pub|   X   |            |      |      X     |
 | Add Teammember prv   |       |            |      |      X     |
 | Remove Teammember prv|       |            |      |      X     |
