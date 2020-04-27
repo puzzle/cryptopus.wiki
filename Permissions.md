@@ -10,7 +10,7 @@ Admins are automatically Teammembers of any public Team, however Conf Admins are
 
 ## General Rules
 
-|                |Admin | Conf Admin | User | Teammember  |
+|                |Admin  | Conf Admin | User | Teammember |
 |----------------|:-----:|:----------:|:----:|:----------:|
 | Create Team pub|   X   |      X     |   X  |            |
 | Update Team pub|   X   |            |      |      X     |        
@@ -36,7 +36,7 @@ Admins are automatically Teammembers of any public Team, however Conf Admins are
 ### Even more Important Permissions
 |                      | Admin | Conf Admin | User | Teammember |
 |----------------------|:-----:|:----------:|:----:|:----------:|
-| Add Teammember pub   |   X   |            |   X  |      X?    |
+| Add Teammember pub   |   X   |            |   X  |      X     |
 | Remove Teammember pub|   X   |            |      |      X     |
 | Add Teammember prv   |       |            |      |      X     |
 | Remove Teammember prv|       |            |      |      X     |
