@@ -30,16 +30,16 @@ In our opinion, the Permissions are given in the best way as they are right now.
 *(X) = only if last Teammember
  
 ### Even more Important Permissions
-|                      | Admin | Conf Admin | User | Teammember | API User |
-|----------------------|:-----:|:----------:|:----:|:----------:|:--------:|
-| Add Teammember pub   |   X   |            |   X  |            |          |
-| Remove Teammember pub|   X   |            |      |      X     |          |  
-| Add Teammember prv   |       |            |      |      X     |          |
-| Remove Teammember prv|       |            |      |      X     |          |
-| Add Group pub        |   X   |            |   X  |            |          |
-| Remove Group pub     |   X   |            |      |      X     |          |  
-| Add Group prv        |       |            |      |      X     |          |
-| Remove Group prv     |       |            |      |      X     |          |
+|                      | Admin | Conf Admin | User | Teammember |
+|----------------------|:-----:|:----------:|:----:|:----------:|
+| Add Teammember pub   |   X   |            |   X  |            |
+| Remove Teammember pub|   X   |            |      |      X     |
+| Add Teammember prv   |       |            |      |      X     |
+| Remove Teammember prv|       |            |      |      X     |
+| Add Group pub        |   X   |            |   X  |            |
+| Remove Group pub     |   X   |            |      |      X     |
+| Add Group prv        |       |            |      |      X     |
+| Remove Group prv     |       |            |      |      X     |
 
 ## User Configuration
 |                 | Admin | Conf Admin |
