@@ -1,28 +1,34 @@
 # These are the defined Permissions in Cryptopus
+
+The Permissions are defined by the Development Team of Cryptopus. 
+
+In our opinion, the Permissions are given in the best way as they are right now. Take a closer look to understand them better!
+
 ## General Rules
 
-|                |Admin | Conf Admin | User | Teammember | API User |
-|----------------|:-----:|:----------:|:----:|:----------:|:--------:|
-| Create Team pub|   X   |            |   X  |            |          |
-| Update Team pub|   X   |            |      |      X     |          |            
-| Delete Team pub|   X   |     (X)    |      |      X     |          |
-| Create Team prv|   X   |            |   X  |            |          |
-| Update Team prv|       |            |      |      X     |          |            
-| Delete Team prv|       |     (X)    |      |      X     |          |
-| Create Group   |   X   |            |      |      X     |          |
-| Update Group   |   X   |            |      |      X     |          |            
-| Delete Group   |   X   |            |      |      X     |          |
-| Create Account |   X   |            |      |      X     |          |
-| Move Account   |   X   |            |      |      X     |          |
-| Update Account |   X   |            |      |      X     |          |            
-| Delete Account |   X   |            |      |      X     |          |
-| Create Item    |   X   |            |      |            |          |
-| Update Item    |   X   |            |      |      X     |          |            
-| Delete Item    |   X   |            |      |      X     |          |
+|                |Admin | Conf Admin | User | Teammember  |
+|----------------|:-----:|:----------:|:----:|:----------:|
+| Create Team pub|   X   |            |   X  |            |
+| Update Team pub|   X   |            |      |      X     |        
+| Delete Team pub|   X   |     (X)    |      |      X     |
+| Create Team prv|   X   |            |   X  |            |
+| Update Team prv|       |            |      |      X     |
+| Delete Team prv|       |     (X)    |      |      X     |
+| Create Group   |   X   |            |      |      X     |
+| Update Group   |   X   |            |      |      X     |
+| Delete Group   |   X   |            |      |      X     |
+| Create Account |   X   |            |      |      X     |
+| Move Account   |   X   |            |      |      X     |
+| Update Account |   X   |            |      |      X     |
+| Delete Account |   X   |            |      |      X     |
+| Create Item    |   X   |            |      |      X     |
+| Update Item    |   X   |            |      |      X     |
+| Delete Item    |   X   |            |      |      X     |
 
 *pub = public <br/>
-*prv = private
-
+*prv = private <br/>
+*(X) = only if last Teammember
+ 
 ### Even more Important Permissions
 |                      | Admin | Conf Admin | User | Teammember | API User |
 |----------------------|:-----:|:----------:|:----:|:----------:|:--------:|
@@ -38,19 +44,19 @@
 ## User Configuration
 |                 | Admin | Conf Admin |
 |-----------------|:-----:|:----------:|
-| Create User     |   X   |     (X)    |
-| Delete User     |   X   |     (x)    |
-| Edit Firstname  |   X   |     (x)    |
-| Edit Lastname   |   X   |     (x)    |
+| Create User     |   X   |      *     |
+| Delete User     |   X   |     *NA    |
+| Edit Firstname  |   X   |     *NA    |
+| Edit Lastname   |   X   |     *NA    |
 | Edit Username   |   X   |            |
 | Edit Password   |   X   |            |
 | Make Conf Admin |   X   |            |
 | Make Admin      |   X   |      X     |
 | Unlock          |   X   |      X     |
 
-(x) = only if selected User is not Admin
+*NA = only if selected User is not Admin
 
-(X) = same as above and User whose LDAP has been deleted
+* same as above and User whose LDAP has been deleted
 
 ### Additional information: <br/>
 Admins can Update or Delete a public Team even if they're not Teammember of it, however not for private Teams.
@@ -81,6 +87,8 @@ Cryptopus features an API. There are the Permissions defined as Follows.
 
 Key Permissions:
 
-Update Account <br/>
-Create Account <br/> 
-Delete Account <br/>
+|              |API User|
+|--------------|:------:|
+|Create Account|   X    |
+|Update Account|   X    |
+|Delete Account|   X    |
