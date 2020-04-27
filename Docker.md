@@ -18,7 +18,7 @@ For ubuntu:
 5. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/config/docker/mysql/mysql-prod.env.tmpl -O mysql-prod.env`
 6. edit mysql-prod.env
 7. `usermod -a -G docker _yourlocalusername_`
-8. edit docker-compose.yml: replace _localhost_ with _127.0.0.1 _under ports
+8. edit docker-compose.yml: replace _localhost_ with _127.0.0.1_ under ports
 7. `docker-compose up -d`
 8. `docker exec -it cryptopus /bin/bash`
 9. `bundle exec rake db:setup`
