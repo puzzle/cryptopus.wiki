@@ -10,7 +10,7 @@ To implement the Permissions into Cryptopus, we used [Pundit](https://github.com
 Every Model has it's associated Policy. In this, the Permissions are set.
 
 ## Team Related
-Admins are automatically Teammembers of non private Teams.
+Cryptopus has private and non private Teams. The difference is just that Admins are added automatically to non private Teams.
 
 **Most permissions are Teammember dependant**
 ### Team
@@ -29,7 +29,7 @@ Admins are automatically Teammembers of non private Teams.
                         
 ### Teammembers 
 Users belong to Teams, which consist of Groups, Groups consist of Accounts, and Accounts can have Items.
-Creating, Deleting, Editing Groups, Accounts and Items of a Team is reserved to its Teammembers.
+Only Teammembers can create, edit or delete the Groups, Accounts or Items of a Team.
 
 |          | Group | Account    | Item |
 |----------|:-----:|:----------:|:----:|
