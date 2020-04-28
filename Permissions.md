@@ -29,6 +29,7 @@ Cryptopus has private and non private Teams. The difference is just that Admins 
                         
 ### Teammembers 
 Users belong to Teams, which consist of Groups, Groups consist of Accounts, and Accounts can have Items.
+
 Only Teammembers can create, edit or delete the Groups, Accounts or Items of a Team.
 
 |          | Group | Account    | Item |
