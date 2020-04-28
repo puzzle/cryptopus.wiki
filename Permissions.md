@@ -4,14 +4,13 @@ The Permissions are defined by the Development Team of Cryptopus.
 
 There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. 
 
-Admins are automatically Teammembers of non private Teams.
-
 ## Pundit gem
 To implement the Permissions into Cryptopus, we used [Pundit](https://github.com/varvet/pundit#pundit). 
 
 Every Model has it's associated Policy. In this, the Permissions are set.
 
 ## Team Related
+Admins are automatically Teammembers of non private Teams.
 
 **Most permissions are Teammember dependant**
 ### Team
@@ -29,6 +28,8 @@ Every Model has it's associated Policy. In this, the Permissions are set.
                              ↳ Only if Team non private
                         
 ### Teammembers 
+Users belong to Teams, which consist of Groups, Groups consist of Accounts, and Accounts can have Items.
+Creating, Deleting, Editing Groups, Accounts and Items of a Team is reserved to its Teammembers.
 
 |          | Group | Account    | Item |
 |----------|:-----:|:----------:|:----:|
@@ -95,14 +96,15 @@ Every Model has it's associated Policy. In this, the Permissions are set.
 \* same as above and User whose LDAP has been deleted
 
 ### Manage API Users
-|                 | Admin | Conf Admin | User | Own API User |
-|-----------------|:-----:|:----------:|:----:|:------------:|
-| Index           |   X   |      X     |   X  |              |
-| Renew Token     |       |            |      |       X      |
-| Delete API User |       |            |      |       X      |
-| Lock            |       |            |      |       X      |
-| Unlock          |       |            |      |       X      |
+Every User can create their own Api Users. For them you have the Following Permissions:
+
+|Allowed Actions  |
+|-----------------|
+| Index           |
+| Renew Token     |
+| Delete API User |
+| Lock            |
+| Unlock          |
 
 *To access this Page you need to be a User::Human
 
-*Own API User = API User created by one of the above Roles - needs to be API User of the User which created him, else is no access granted.
