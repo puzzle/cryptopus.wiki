@@ -28,12 +28,16 @@ Every Model has it's associated Policy. In this, the Permissions are set.
 | List Members      |   X   |      X     |      |      X     |
                              ↳ Only if Team non private
                         
-### Group
-|                |Admin  | Conf Admin | User | Teammember |
-|----------------|:-----:|:----------:|:----:|:----------:|
-| Create Group   |   X   |            |      |      X     |
-| Update Group   |   X   |            |      |      X     |
-| Delete Group   |   X   |            |      |      X     |
+### Teammembers 
+
+|          | Group | Account    | Item |
+|----------|:-----:|:----------:|:----:|
+| Create   |   X   |     X      |   X  |
+| Update   |   X   |     X      |   X  |
+| Delete   |   X   |     X      |   X  |
+| Move     |       |     X      |      |
+
+<!--
 
 ### Account
 |                |Admin  | Conf Admin | User | Teammember |
@@ -51,7 +55,7 @@ Every Model has it's associated Policy. In this, the Permissions are set.
 | Delete Item    |   X   |            |      |      X     |
 
 *(X) = only if last Teammember
-****
+-->
 
 ## Admin
 
