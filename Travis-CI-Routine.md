@@ -1,6 +1,11 @@
-Automated tests run for every pull request and for every commit to the branches master and stable. 
+Automated tests run for every **pull request** and for every commit to the branches **master** and **stable**.  
+Further, the build can be triggered **manually** and cron jobs can be defined to run **periodically**.
 
-The Travis Routine is defined in this [file](https://github.com/puzzle/cryptopus/blob/master/.travis.yml).
+To manually start the build, you need to open the [Repository](https://travis-ci.org/puzzle/cryptopus) and then under the **More Options** menu click **Trigger build**.
+
+The Travis Routine is defined in this [file](https://github.com/puzzle/cryptopus/blob/master/.travis.yml) and further the rake tasks are defined in [lib/tasks](https://github.com/puzzle/cryptopus/tree/master/lib/tasks).
+
 You'll find the travis repository [here](https://travis-ci.org/puzzle/cryptopus).
 
-To manually start the build, you need to open the Dashboard of Travis and then go to the Job -> More Options -> Trigger build.
+
+
