@@ -1,4 +1,4 @@
-Automated tests run for every **pull request** and for every commit to the branches **master** and **stable**.  
+Automated tests run for every **pull request** and for every **push** to the branches **master** and **stable**.  
 Further, the build can be triggered **manually** and cron jobs can be defined to run **periodically**.
 
 To manually start the build, you need to open the Travis [Repository](https://travis-ci.org/puzzle/cryptopus) and then under the **More Options** menu click **Trigger build**.
