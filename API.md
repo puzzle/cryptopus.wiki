@@ -2,6 +2,10 @@ It is now possible to connect with Cryptopus via an API User.
 
 This API-User is personalized and able to query all accounts it is enabled in for either a name or a tag.
 
+## API Standard
+
+The Cryptopus API follows the [JSON API Standard](https://jsonapi.org/)
+
 ## Creating an API-User
 
 1. Go to your Profile Page (click on your name to the top right).
@@ -67,25 +71,21 @@ curl --request PATCH 'localhost:3000/api/accounts/1' \
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' \
 --header 'Accept: application/json' \
 --header 'Content-Type: application/json' \
---data '{"account": {"accountname": "Bob Meyer"}}'
+--data '{"data": {"attributes": {"accountname": "Bob Meyer"}}}'
 ```
 
 Basic cURL request from Command line:
 
 ```sh
-curl -X PATCH -d "account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer" \
+curl -X PATCH -d "data%5Battributes%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer" \
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' \
 --header 'Authorization-User: YOUR_AUTH_USER' \
 --url 'http://localhost:3000/API/accounts/1'
 ```
 
-The QUERY needs to look similar this, e.g.:
-
-`account?account_name=Bob+Meyer&account_tag=taggy`
-
 In the Background is equal to this:
 
-`{"account"=>{"accountname"=>"Bob Meyer", "tag"=>"taggy"}}`
+`{"data": {"attributes"=>{"accountname"=>"Bob Meyer", "tag"=>"taggy"}}}`
 
 ## Query Cryptopus with the API user
 
@@ -106,7 +106,7 @@ This in an example for an update call:
 curl --request PATCH --url 'http://localhost:3000/api/accounts/1' \
 --header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED' \ 
 --header 'Authorization-User: YOUR_AUTH_USER' \
---data 'account%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer'
+--data 'data%5Battributes%5Btag%5D=taggy&account%5Baccountname%5D=Bob+Meyer'
 ```
 
 Use this for a GET request:
