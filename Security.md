@@ -4,7 +4,7 @@ To ensure Security, which is the most important quality for Cryptopus, many meth
 
 ### Rails Security Mechanisms
 Rails itself offers many security measures. ([Security of Ruby On Rails](https://guides.rubyonrails.org/security.html))
-* **Roles**: an internal policy system manages the access rights of the different user roles like admins/config-admins and normal users
+* **Roles**: An internal policy system manages the access rights of the different user roles like admins/config-admins and normal users
 * **Reset Session Fixation**: After 5 minutes the user is automatically logged out and the session is destroyed.
 * **CSRF Protection**: Cross-Site Request Forgery attacks are averted by using unique tokens.
 * SessionStorage instead of LocalStorage is used
@@ -16,7 +16,7 @@ Cryptopus offers the possibility to white-list countries by IP addresses and blo
 Cryptopus notices and locks an account that attempts to login by brute-forcing a password. The lock-time increases exponentially with the number of login attempts and can be unlocked by an admin.
 
 ### HTTPS Security Mechanisms
-* **Content Security Policy** is a HTTPS feature and detects and mitigates certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement to distribution of malware. CSP can control content like scripts or style-sheets to be not defined inline and can restrict the sources of included content to trusted sites.
+* **Content Security Policy** detects and mitigates certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. CSP can restrict the sources of included content to trusted sites.
 
 * **HTTPS is always enforced**
 
