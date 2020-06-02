@@ -18,7 +18,7 @@ Cryptopus notices and locks an account that attempts to login by brute-forcing a
 ### HTTPS Security Mechanisms
 * **Content Security Policy** detects and mitigates certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. CSP can restrict the sources of included content to trusted sites.
 
-* **HTTPS is always enforced**
+* **HTTPS** is always **enforced**
 
 
 
