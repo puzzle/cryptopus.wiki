@@ -12,7 +12,7 @@ The Cryptopus API follows the [JSON API Standard](https://jsonapi.org/)
 2. Switch to the tab 'API-Users'.
 3. Press the button 'New'.
 
-This new API-User does not have any rights yet. You have to enable him for every team you want him to have access to.
+This new API-User does not have any rights yet. You have to explicitly enable it for any team you want to access. 
 
 ## Give rights to the API-User
 
@@ -23,11 +23,10 @@ This new API-User does not have any rights yet. You have to enable him for every
 ## Accessible Routes
 
 - Lock an API-User by id: `GET /api/api_users/1/lock`
-- Unlock an API-User: ̀GET /api/api_users/1/unlock`
+- Unlock an API-User: ̀`GET /api/api_users/1/unlock`
 - Refresh Token: `GET /api/api_users/1/lock`
 - To Delete a Token: `DELETE /api/api_users/1/token`
-- Team Members: `GET /api/teams`
-- Last Team Member Teams: `GET /api/teams/last_teammember_teams`
+- List Teams: `GET /api/teams`
 
 ## Authorization
 
