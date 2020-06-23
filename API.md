@@ -20,14 +20,6 @@ This new API-User does not have any rights yet. You have to explicitly enable it
 2. Switch to the tab 'API-Users'.
 3. Toggle 'Enabled'.
 
-## Accessible Routes
-
-- Lock an API-User by id: `GET /api/api_users/1/lock`
-- Unlock an API-User: ̀`GET /api/api_users/1/unlock`
-- Refresh Token: `GET /api/api_users/1/lock`
-- To Delete a Token: `DELETE /api/api_users/1/token`
-- List Teams: `GET /api/teams`
-
 ## Authorization
 
 You need to set the following headers in your request:
