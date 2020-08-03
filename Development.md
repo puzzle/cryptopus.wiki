@@ -44,9 +44,10 @@ Start the Rails server:
 
 `rails s`
 
-Browse to http://localhost:3000 and login with default credentials:
+Browse to http://localhost:3000/session/local and login with default root credentials:
 
 user = "root" and password = "password"
+_(Non-root login is http://localhost:3000/ or http://localhost:3000/session/new)_
 
 ### Ember Frontend
 
