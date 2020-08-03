@@ -1,16 +1,16 @@
-# These are the defined Permissions in Cryptopus
+# Permissions in Cryptopus
 
-The Permissions are defined by the Development Team of Cryptopus. 
+The permissions are defined by the development team of Cryptopus. 
 
-There are 3 Roles in general, **Admins**, **Conf Admins** and normal **Users**. 
+There are 3 roles in general, **Admins**, **Conf Admins** and normal **Users**. 
 
 ## Pundit gem
-To implement the Permissions into Cryptopus, we used [Pundit](https://github.com/varvet/pundit#pundit). 
+To implement the permissions into Cryptopus, we used [Pundit](https://github.com/varvet/pundit#pundit). 
 
-Every Model has it's associated Policy. In this, the Permissions are set.
+Every model has it's associated policy. There the permissions are set.
 
 ## Team Related
-Cryptopus has private and non private Teams. The difference is just that Admins are added automatically to non private Teams.
+Cryptopus has **private** and **non-private** Teams. The difference is just that Admins are added automatically to non-private Teams.
 
 **Most permissions are Teammember dependant**
 ### Team
@@ -21,18 +21,18 @@ Cryptopus has private and non private Teams. The difference is just that Admins 
 | Delete Team       |   X   |     (X)    |      |     (X)    |
 | Add Teammember    |   X   |            |   X  |      X     |
 | Remove Teammember |   X   |            |      |      X     |
-| Add Group         |   X   |            |   X  |            |
-| Remove Group      |   X   |            |      |      X     |
+| Add Folder         |   X   |            |   X  |            |
+| Remove Folder      |   X   |            |      |      X     |
 | Index All         |   X   |      X     |      |      X     |
 | List Members      |   X   |      X     |      |      X     |
                              ↳ Only if Team non private
                         
 ### Teammembers 
-Users belong to Teams, which consist of Groups, Groups consist of Accounts, and Accounts can have Items.
+Users belong to Teams, which consist of Folders, Folders consist of Accounts, and Accounts can have Items.
 
-Only Teammembers can create, edit or delete the Groups, Accounts or Items of a Team.
+Only Teammembers can create, edit or delete the Folders, Accounts or Items of a Team.
 
-|          | Group | Account    | Item |
+|          | Folder | Account    | Item |
 |----------|:-----:|:----------:|:----:|
 | Create   |   X   |     X      |   X  |
 | Update   |   X   |     X      |   X  |
