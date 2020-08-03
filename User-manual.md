@@ -11,8 +11,11 @@ Teams are expandable to list all folders, which in turn again can be expanded to
 
 ## Adding and editing content
 New Teams/Folders/Accounts can be added using the dropdown menu at the top.
+
 ![Add](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/cryptopus_add.png)
+
 Further, everything can be edited by clicking on the corresponding pen icon. All forms are convenient modal windows.
+
 ![Modal](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/cryptopus_modal.png)
 
 ### Search over URL
