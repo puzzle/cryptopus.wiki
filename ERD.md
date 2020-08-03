@@ -13,6 +13,7 @@ The Bachman notation is used in the ERD. Here's an example:
 ### Update ERD
 
 1. Install rails-erd: [install guide](https://github.com/voormedia/rails-erd)
+> (Important: rails-erd uses sextant, which is deprecated since Rails 5.1. To make it work, replace `before_filter` with `before_action` in `/home/__user__/.rvm/gems/ruby-2.5.7/gems/sextant-0.2.4/app/controllers/sextant/routes_controller.rb`
 
 2. Type following command in cryptopus-root directory:  *erd --notation=bachman --filetype=png*
 
