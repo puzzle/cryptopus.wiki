@@ -13,7 +13,7 @@ Rails itself offers many security measures. ([Security of Ruby On Rails](https:/
 Cryptopus offers the possibility to white-list countries by IP addresses and block access from other sources.
 
 ### Root Access
-Root login is only possible from a local IP. Root can't log in on the normal login route. The root login route is /session/local.
+Root login is only possible from a local IP. Root can't log in on the normal login route. The root login route is `/session/local`.
 
 ### Anti-Brute Force
 Cryptopus notices and locks an account that attempts to login by brute-forcing a password. The lock-time increases exponentially with the number of login attempts and can be unlocked by an admin.
