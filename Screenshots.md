@@ -1,9 +1,22 @@
-![Mainpage](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/mainpage.png)
+**start page**
+![Mainpage](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/ember_start.png)
 
-**managing users**
+***
 
-![Users](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/users.png)
+**team view**
+![Team](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/ember_team.png)
+
+***
 
 **retreiving account details**
+![Account](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/ember_account.png)
 
-![Account](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/account.png)
+***
+
+**All forms are modular windows**
+![Account Modal](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/ember_modal.png)
+
+***
+
+**managing users**
+![Admin](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/screenshots/ember_admin.png)
