@@ -19,15 +19,3 @@ Some results:
 * `aaaaaa`: weak
 * `myPass145`: good
 * `myPass145$`: strong
-
-Weak:
-
-[![Weak](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/weak.png)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/weak.png)
-
-Good:
-
-[![Good](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/good.png)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/good.png)
-
-Strong:
-
-[![Strong](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/strong.png)](https://github.com/puzzle/cryptopus/blob/master/app/assets/images/strong.png)

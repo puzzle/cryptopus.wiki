@@ -1,4 +1,4 @@
-There are four fabricators to generate a team, group, account or user to use in order to test code.
+There are four fabricators to generate a team, folder, account or user to use in order to test code.
 All Attributes are generated randomly.
 
 ## Account
@@ -6,9 +6,9 @@ All Attributes are generated randomly.
 To create an account:
 `Fabricate(:account)`
 
-## Group
-To create a group:
-`Fabricate(:group)`
+## Folder
+To create a folder:
+`Fabricate(:folder)`
 
 ## Teams
 
@@ -20,7 +20,7 @@ To create a non_private_team:
 To create a private_team:
 `Fabricate(:private_team)`
 
-Creating a team creates a group and an account for it aswell. Additionaly it fabricates a User as it's creator and, for non_private Teams, adds every available admin to the list of teammembers.
+Creating a team creates a folder and an account for it aswell. Additionaly it fabricates a User as it's creator and, for non_private Teams, adds every available admin to the list of teammembers.
 
 ## Users
 
