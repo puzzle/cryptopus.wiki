@@ -39,6 +39,20 @@ Besides manually clicking in the profile page, it is possible to access your API
 
 ## Account
 
+### Read
+
+The URL looks like this: `GET /api/accounts/:id`
+
+1. cURL for a GET request could look like this:
+
+```sh
+curl --request GET 'localhost:3000/api/accounts/1' \
+--header 'Authorization-User: YOUR_AUTH_USER' \
+--header 'Authorization-Password: YOUR_AUTH_PASSWORD_BASE64_ENCODED'
+```
+
+### Update
+
 Accounts can be updated through the API. Therefore you need to be in the team in which the account belongs to and you need to know the :id of the account.
 
 **Avoid giving the Query in the URL** like this: `PATCH /api/accounts/:id?QUERY`
