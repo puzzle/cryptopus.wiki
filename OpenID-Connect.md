@@ -4,10 +4,10 @@ With Version > 3.6 Cryptopus supports Single-Sign-On (SSO) with OpenID Connect /
 
 ## Setup
 
+![Mainpage](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/keycloak1.png)
 
-
-
-
+* Token Claim Name: cryptopus_pk_secret_base
+* User Attribute Name for random string: cryptopus.pk_secret_base
 
 ## Development
 
