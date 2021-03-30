@@ -1,13 +1,35 @@
-**currently in development**
-
 With Version > 3.6 Cryptopus supports Single-Sign-On (SSO) with OpenID Connect / Keycloak
 
 ## Setup
+
+Check [Keycloak Development Setup](https://github.com/puzzle/cryptopus/tree/master/config/docker/keycloak-development) for a working example.
+
+### Create a custom openid connect attribute
 
 ![Mainpage](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/keycloak1.png)
 
 * Token Claim Name: cryptopus_pk_secret_base
 * User Attribute Name for random string: cryptopus.pk_secret_base
+
+### Create auth.yml
+
+```
+provider: openid-connect
+
+oidc:
+  client_id: cryptopus
+  host: my-keycloak
+  host_port: 443
+  host_scheme: https
+  secret: 'my-oidc-secret'
+  authorization_endpoint: '/auth/realms/my-realm/protocol/openid-connect/auth'
+  token_endpoint: '/auth/realms/my-realm/protocol/openid-connect/token'
+  user_subject: preferred_username
+  certs_url: https://my-keycloak/auth/realms/my-realm/protocol/openid-connect/certs
+  additional_scopes:
+    - email
+```
+
 
 ## Development
 
