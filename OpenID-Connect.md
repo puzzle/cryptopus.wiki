@@ -1,8 +1,14 @@
 With Version > 3.6 Cryptopus supports Single-Sign-On (SSO) with OpenID Connect / Keycloak
 
-## Setup
+## General integration
 
-Check [Keycloak Development Setup](https://github.com/puzzle/cryptopus/tree/master/config/docker/keycloak-development) for a working example.
+Cryptopus expects an ID-Token containing a claim named `cryptops_pk_secret_base` with a 32 characters longs alphanumeric secret for each user.  
+
+## Setup with Keycloak
+
+Check [Keycloak Development Setup](https://github.com/puzzle/cryptopus/tree/master/config/docker/keycloak-development) for a working example using Keycloak.
+
+This Setup with Keycloak is based on [RandomString OIDC Mapper](https://github.com/puzzle/keycloak-randomstring-oidc-mapper-extension).
 
 ### Create a custom openid connect attribute
 
@@ -11,7 +17,9 @@ Check [Keycloak Development Setup](https://github.com/puzzle/cryptopus/tree/mast
 * Token Claim Name: cryptopus_pk_secret_base
 * User Attribute Name for random string: cryptopus.pk_secret_base
 
-### Create auth.yml
+### Cryptopus Auth Config
+
+override existing config/auth.yml:
 
 ```
 provider: openid-connect
@@ -29,9 +37,6 @@ oidc:
   additional_scopes:
     - email
 ```
-
-
-## Development
 
 ## Further Resources
 
