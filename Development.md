@@ -14,7 +14,7 @@
 
 `gem install bundler`
 
-`nvm install 10.13.0`
+`nvm install 10.22.0`
 
 ### Cryptopus
 
