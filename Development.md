@@ -47,14 +47,10 @@ docker-compose ps
 This should look something like this:
 
 ```
-          Name                         Command               State                 Ports               
--------------------------------------------------------------------------------------------------------
-development_cache_1         docker-entrypoint.sh memca ...   Up      11211/tcp                         
-development_db_1            docker-entrypoint.sh --sor ...   Up      0.0.0.0:33066->3306/tcp, 33060/tcp
-development_mailcatcher_1   container-entrypoint mailc ...   Up      0.0.0.0:1080->1080/tcp, 8080/tcp                       
-development_rails_1         rails-entrypoint rails ser ...   Up      0.0.0.0:3000->3000/tcp, 8080/tcp  
-development_sphinx_1        sphinx-start                     Up      36307/tcp                         
-development_worker_1        rails-entrypoint rails job ...   Up      8080/tcp
+      Name                     Command               State                                                              Ports                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cryptopus_ember_1   ember-entrypoint ember serve     Up      0.0.0.0:4200->4200/tcp,:::4200->4200/tcp, 0.0.0.0:7020->7020/tcp,:::7020->7020/tcp, 0.0.0.0:7357->7357/tcp,:::7357->7357/tcp
+cryptopus_rails_1   rails-entrypoint rails ser ...   Up      0.0.0.0:3000->3000/tcp,:::3000->3000/tcp 
 ```
 
 Access the web application by browser: http://localhost:3000 and log in using *alice* and password *password*.
