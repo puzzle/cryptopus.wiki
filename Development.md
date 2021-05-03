@@ -1,69 +1,97 @@
-# Setup Development Environment
+# Cryptopus Development 👩🏽‍💻
 
-### Install the database and dependencies using this command (Ubuntu):
-`sudo apt-get install sqlite3 mysql-client libmysqlclient-dev libqtwebkit-dev`
+We're glad you want to setup your machine for cryptopus development 💃
 
-### Prerequisites:
+## System Requirements
 
-* [RVM](https://rvm.io)
-* [NVM](https://github.com/creationix/nvm)
-* [Yarn](https://classic.yarnpkg.com/en/docs/install)
+You need to have [Docker][docker] and _[docker-compose][doco]_ installed on your computer.
+The free _Docker Community Edition (CE)_ works perfectly fine. Make sure your user is part of the docker group:
+```bash
+usermod -a -G docker $USER
+```
 
-### Install Ruby, Ruby-Bundler and Node:
-`rvm install 2.5`
+[docker]: https://docs.docker.com/install/
+[doco]: https://docs.docker.com/compose/install/
 
-`gem install bundler`
+Additionally you need **git** to be installed and configured.
+ 
+ 🐧 This manual focuses on Linux/Ubuntu. Hitobito development also runs on other plattforms with some adjustments. 
 
-`nvm install 10.22.0`
+## Preparation
 
-### Cryptopus
+First you need to clone this repository:
 
-Go to your target Directory and clone the repository:
+```bash
+mkdir -p ~/git/
+git clone https://github.com/puzzle/cryptopus.git
+```
 
-`git clone git://github.com/puzzle/cryptopus.git`
+⚡ If your user id is not 1000 (run id -u to check), you need to export this as env variable: **export UID=$UID** before running any of the further commands. Maybe you want to add this to your bashrc.
 
-Build Cryptopus with the bundler:
+## Start Development Containers
 
-`cd cryptopus`
+To start the Cryptopus application, run the following command in your shell:
 
-`bundle install`
+```bash
+docker-compose up -d
+```
 
-Create and initialize the database:
+⚡ This will also install all required gems and seed the database, which takes some time to complete if it's executed the first time. You can follow the progress using `docker-compose logs --follow rails` (exit with Ctrl+C).
 
-`rake db:create`
+After the startup has completed (once you see `Listening on tcp://0.0.0.0:3000` in the logs), make sure all services are up and running:
 
-`rake db:setup`
+```bash
+docker-compose ps
+```
 
-`rake geo:fetch`
+This should look something like this:
 
-Install Frontend dependencies:
+```
+          Name                         Command               State                 Ports               
+-------------------------------------------------------------------------------------------------------
+development_cache_1         docker-entrypoint.sh memca ...   Up      11211/tcp                         
+development_db_1            docker-entrypoint.sh --sor ...   Up      0.0.0.0:33066->3306/tcp, 33060/tcp
+development_mailcatcher_1   container-entrypoint mailc ...   Up      0.0.0.0:1080->1080/tcp, 8080/tcp                       
+development_rails_1         rails-entrypoint rails ser ...   Up      0.0.0.0:3000->3000/tcp, 8080/tcp  
+development_sphinx_1        sphinx-start                     Up      36307/tcp                         
+development_worker_1        rails-entrypoint rails job ...   Up      8080/tcp
+```
 
-`yarn`
+Access the web application by browser: http://localhost:3000 and log in using *alice* and password *password*.
 
-Start the Rails server:
+## Development
 
-`rails s`
+Start developing by editing files in this repository locally with your prefered editor. 
 
-Browse to http://localhost:3000/session/local and login with default root credentials:
+### Running rails tasks, console
 
-user = "root" and password = "password"
-_(Non-root login is http://localhost:3000/ or http://localhost:3000/session/new)_
+For running tests, executing tasks like **rails routes** or starting the rails console in **development** environment, run the following command:
 
-### Ember Frontend
+```bash
+docker-compose exec rails bash
+```
 
-Navigate to the frontend folder and install dependencies:
+### HTTP request debugging with pry
 
-`cd frontend`
+For debugging with pry during a HTTP request, you can attach to the running docker container:
 
-`yarn install`
+```bash
+docker attach $(docker-compose ps | grep _rails_1 | cut -d ' ' -f 1)
+```
 
-Start the ember server:
+For detaching after debugging, you use CTRL+p followed by CTRL+q
 
-`yarn start`
+### Shutdown
 
-***
+🍺 finished work ? execute **docker-compose down** to shut down all running containers
 
+### Updating Images
 
+When the images of this project change, execute the following command to update them locally:
+
+```bash
+docker-compose build --no-cache
+```
 # Development Process
 ## Before a Pull Request
 1. Write tests (TDD)
