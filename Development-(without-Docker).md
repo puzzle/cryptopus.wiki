@@ -10,7 +10,7 @@
 * [Yarn](https://classic.yarnpkg.com/en/docs/install)
 
 ### Install Ruby, Ruby-Bundler and Node:
-`rvm install 2.5`
+`rvm install 2.7`
 
 `gem install bundler`
 
