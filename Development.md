@@ -77,6 +77,15 @@ docker attach $(docker-compose ps | grep _rails_1 | cut -d ' ' -f 1)
 
 For detaching after debugging, you use CTRL+p followed by CTRL+q
 
+### Running Tests / Specs
+
+#### System Specs (end2end)
+
+1. To test with the latest frontend changes, build frontend assets first
+
+```bash
+docker-compose exec ember yarn build --prod
+```
 ### Shutdown
 
 🍺 finished work ? execute **docker-compose down** to shut down all running containers
