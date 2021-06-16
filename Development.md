@@ -82,9 +82,13 @@ For detaching after debugging, you use CTRL+p followed by CTRL+q
 #### System Specs (end2end)
 
 1. To test with the latest frontend changes, build frontend assets first
-
 ```bash
 docker-compose exec ember yarn build --prod
+```
+2. Run system spec
+```bash
+docker-compose exec rails bash
+rspec --tag type:system spec/system/settings_system_spec.rb
 ```
 ### Shutdown
 
