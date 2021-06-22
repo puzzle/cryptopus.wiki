@@ -38,6 +38,8 @@ Create and initialize the database:
 
 `rake geo:fetch`
 
+`rake db:seed`
+
 Install Frontend dependencies:
 
 `yarn`
