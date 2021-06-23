@@ -1,6 +1,6 @@
 # Official Docker Image
 
-there's an official build on dockerhub: https://hub.docker.com/r/puzzle/cryptopus/
+there's an official build on quay.io: https://quay.io/repository/puzzle/cryptopus
 
 |*tag*|*purpose*|*description*|
 |-----|---------|-------------|
