@@ -3,6 +3,12 @@
 ### Install the database and dependencies using this command (Ubuntu):
 `sudo apt-get install sqlite3 mysql-client libmysqlclient-dev libqtwebkit-dev`
 
+### Windows Install:
+wsl for Linux command Line:
+https://docs.microsoft.com/en-us/windows/wsl/install-win10
+for firefox:
+https://virtualizationreview.com/articles/2017/02/08/graphical-programs-on-windows-subsystem-on-linux.aspx
+
 ### Prerequisites:
 
 * [RVM](https://rvm.io)
