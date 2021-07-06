@@ -79,18 +79,27 @@ For detaching after debugging, you use CTRL+p followed by CTRL+q
 
 ### Running Tests / Specs
 
-#### System Specs (end2end)
+#### Preparations
 
-1. To test with the latest frontend changes, build frontend assets first
+To test with the latest frontend changes, build frontend assets first
 ```bash
 docker-compose exec ember yarn build --prod
 docker-compose exec rails /myapp/bin/prepare-frontend.sh
 ```
-2. Run system spec
+
+##### System Specs (end2end)
+
 ```bash
 docker-compose exec rails bash
 rspec --tag type:system spec/system/settings_system_spec.rb
 ```
+You may have to prepend your commands within the docker rails bash with `bundle exec`
+
+##### Frontend Specs
+
+Simply visit [localhost:4200/tests](http://localhost:4200/tests)  
+Edited tests will automatically restart when saved.
+
 ### Shutdown
 
 🍺 finished work ? execute **docker-compose down** to shut down all running containers
