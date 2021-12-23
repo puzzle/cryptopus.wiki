@@ -14,6 +14,6 @@ You can also take a look into the [Ember CLI][ember] which makes things a lot ea
 [emgui]: https://guides.emberjs.com/release/tutorial/part-1/
 
 ## Backend 🏢
-- [Official rails tutorials][ratut]
+- [Official Rails tutorials][ratut]
 
 [ratut]: https://guides.rubyonrails.org/getting_started.html
