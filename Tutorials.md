@@ -1,4 +1,3 @@
-# Tutorials
 To get familiar with the technology Cryptopus is using, walk your-self through any of the following tutorials:
 
 ## Frontend ⚡
