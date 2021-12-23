@@ -123,7 +123,9 @@ If you're not already familiar with emberjs, look out for any getting started gu
 - [Official EmberJS getting started][emgui]
 - [Frontend getting started](https://github.com/puzzle/cryptopus/blob/master/frontend/README.md)
 
-To contribute for the frontend, it is recommended that you've preinstalled the [Ember Inspector for Chrome][emberinch] or [for Firefox][emberinfi]. You can also take a look into the [Ember CLI][ember] which makes things a lot easier.
+To contribute for the frontend, it is recommended that you've preinstalled the [Ember Inspector for Chrome][emberinch] or [for Firefox][emberinfi]. 
+
+You can also take a look into the [Ember CLI][ember] which makes creating components and running tests, etc... a lot easier.
 
 [ember]: https://ember-cli.com/
 [emberinch]: https://chrome.google.com/webstore/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi
