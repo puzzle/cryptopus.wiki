@@ -79,6 +79,39 @@ For detaching after debugging, you use CTRL+p followed by CTRL+q
 
 ### Running Tests / Specs
 
+There's 3 different kind of tests in Cryptopus:
+
+#### Unit-/Controller Tests
+
+Those are the Ruby-Land tests and are for testing the Rails backend.
+
+To run a specific test file:
+```bash
+docker-compose exec rails bash
+rspec spec/controllers/session_controller_spec.rb
+```
+or for even a specific test case, add the line number
+```bash
+rspec spec/controllers/session_controller_spec.rb:42
+```
+
+backend specs reside all in the **spec** folder: 
+
+|folder|content|
+|-|-|
+|controllers|controller tests|
+|integration|backend/api tests independent from controllers|
+|migrations|tests for db migrations|
+|policies|tests for pundit policies|
+
+controllers, integration, migrations, policies, unit
+
+#### Frontend Tests
+
+#### End two End / System Tests
+
+
+
 #### Preparations
 
 To test with the latest frontend changes, build frontend assets first
