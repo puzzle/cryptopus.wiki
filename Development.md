@@ -33,6 +33,7 @@ git clone https://github.com/puzzle/cryptopus.git && cd ~/git/cryptopus
 First compile frontend, mainly to make all assets available to rails server.
 ```bash
 docker-compose run ember yarn build --prod
+docker-compose exec rails ./bin/prepare-frontend.sh
 ```
 To start the Cryptopus application, run the following command in your shell:
 
