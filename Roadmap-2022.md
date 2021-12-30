@@ -10,6 +10,7 @@
 * Bugfixing
   * https://github.com/puzzle/cryptopus/issues/496
   * https://github.com/puzzle/cryptopus/issues/492
+  * https://github.com/puzzle/cryptopus/issues/471
 * Feature Dark Mode [497](https://github.com/puzzle/cryptopus/issues/497)
 * Remove hardcoded sentry url: https://github.com/puzzle/cryptopus/issues/487
 
