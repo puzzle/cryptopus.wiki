@@ -24,3 +24,7 @@
 ## 5.0 Encryptables
 
 see https://github.com/puzzle-bbt/kon-cryptopus-encryptables
+
+## Browser Plugin
+
+### 1.0
