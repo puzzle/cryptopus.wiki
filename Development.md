@@ -67,6 +67,10 @@ For running tests, executing tasks like **rails routes** or starting the rails c
 docker-compose exec rails bash
 ```
 
+### Tests
+
+For executing automated unit, controller, system ... tests, see [Development Testing](https://github.com/puzzle/cryptopus/wiki/Development-Testing)
+
 ### HTTP request debugging with pry
 
 For debugging with pry during a HTTP request, you can attach to the running docker container:
@@ -76,62 +80,6 @@ docker attach $(docker-compose ps | grep _rails_1 | cut -d ' ' -f 1)
 ```
 
 For detaching after debugging, you use CTRL+p followed by CTRL+q
-
-### Running Tests / Specs
-
-There's 3 different kind of tests in Cryptopus:
-
-#### Unit-/Controller Tests
-
-Those are the Ruby-Land tests and are for testing the Rails backend.
-
-To run a specific test file:
-```bash
-docker-compose exec rails bash
-rspec spec/controllers/session_controller_spec.rb
-```
-or for even a specific test case, add the line number
-```bash
-rspec spec/controllers/session_controller_spec.rb:42
-```
-
-backend specs reside all in the **spec** folder: 
-
-|folder|content|
-|-|-|
-|controllers|controller tests|
-|integration|backend/api tests independent from controllers|
-|migrations|tests for db migrations|
-|policies|tests for pundit policies|
-
-controllers, integration, migrations, policies, unit
-
-#### Frontend Tests
-
-#### End two End / System Tests
-
-
-
-#### Preparations
-
-To test with the latest frontend changes, build frontend assets first
-```bash
-docker-compose exec ember yarn build --prod
-docker-compose exec rails /myapp/bin/prepare-frontend.sh
-```
-
-##### System Specs (end2end)
-
-```bash
-docker-compose exec rails bash
-rspec --tag type:system spec/system/settings_system_spec.rb
-```
-You may have to prepend your commands within the docker rails bash with `bundle exec`
-
-##### Frontend Specs
-
-Simply visit [localhost:4200/tests](http://localhost:4200/tests)  
-Edited tests will automatically restart when saved.
 
 ### Shutdown
 
