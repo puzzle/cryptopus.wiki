@@ -69,7 +69,7 @@ docker-compose exec rails bash
 
 ### Tests
 
-For executing automated unit, controller, system ... tests, see [Development Testing](https://github.com/puzzle/cryptopus/wiki/Development-Testing)
+[Development Testing](https://github.com/puzzle/cryptopus/wiki/Development-Testing) for executing automated unit, controller, system ... tests
 
 ### HTTP request debugging with pry
 
