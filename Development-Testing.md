@@ -37,6 +37,7 @@ Those tests are running the full stack. So there's a webbrowser (firefox) starte
 
 ```bash
 docker-compose exec ember yarn build --prod
+docker-compose run rails ./bin/prepare-frontend.sh
 ```
 
 ### Run Tests
