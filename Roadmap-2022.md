@@ -11,12 +11,12 @@
   * https://github.com/puzzle/cryptopus/issues/496
   * https://github.com/puzzle/cryptopus/issues/492
   * https://github.com/puzzle/cryptopus/issues/471
-* Feature Dark Mode [497](https://github.com/puzzle/cryptopus/issues/497)
 * Remove hardcoded sentry url: https://github.com/puzzle/cryptopus/issues/487
 
 ## 4.2
 * Ruby 3.0 Upgrade
 * Rails 7.0 upgrade
+* Feature Dark Mode [497](https://github.com/puzzle/cryptopus/issues/497)
 
 ## 4.3
 * Feature Access Log
