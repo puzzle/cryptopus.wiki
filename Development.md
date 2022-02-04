@@ -15,7 +15,7 @@ usermod -a -G docker $USER
 
 Additionally you need **git** to be installed and configured.
  
- 🐧 This manual focuses on Linux/Ubuntu. Hitobito development also runs on other plattforms with some adjustments. 
+ 🐧 This manual focuses on Linux/Ubuntu. Cryptopus development also runs on other plattforms with some adjustments. 
 
 ## Preparation
 
@@ -36,6 +36,8 @@ docker-compose run ember yarn build --prod
 docker-compose run rails rails db:setup
 docker-compose run rails ./bin/prepare-frontend.sh
 ```
+If you have gcloud Problems with the above commands run this to properly set the python version that GCloud uses: `export CLOUDSDK_PYTHON=python2`
+
 To start the Cryptopus application, run the following command in your shell:
 
 ```bash
