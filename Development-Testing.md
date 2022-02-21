@@ -36,7 +36,6 @@ Those tests are running the full stack. So there's a webbrowser (firefox) starte
 ⚠️ Make sure to run these commands before running the test when there's changes in the ember frontend
 
 ```bash
-rm -r frontend/dist/*
 docker-compose exec ember yarn build --prod
 docker-compose exec rails ./bin/prepare-frontend.sh
 ```
