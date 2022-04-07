@@ -15,7 +15,13 @@ usermod -a -G docker $USER
 
 Additionally you need **git** to be installed and configured.
  
- 🐧 This manual focuses on Linux/Ubuntu. Cryptopus development also runs on other plattforms with some adjustments. 
+ 🐧 This manual focuses on Linux/Ubuntu. Cryptopus development also runs on other plattforms with some adjustments.  
+  
+### Windows users
+If you're on Windows you should be able to Download Ubuntu from Microsoft Store. Note that you need to enable Subsystem for Linux and virtual machine platform in your Windows features.  
+Then you can open Ubuntu and follow the manual using the Ubuntu console.  
+When you finished use your Windows IDE and open the cryptopus folder that's located in your Linux subsystem -> Ubuntu and start developing.  
+If this doesn't work you can always use a VM.
 
 ## Preparation
 
