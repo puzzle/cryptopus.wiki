@@ -10,7 +10,7 @@ Cryptopus doesn't wash your dishes nor does it walk your dog. But even better:
 
 * It lets you store usernames, passwords and further descriptions.
 * You can even attach files.
-* All your data will be encrypted, including the attachments
+* All your data will be encrypted, including the attachments.
 * There is no shared master password.
 * Flock together with other users.
 * Assign data to those groups.
