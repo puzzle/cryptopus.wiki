@@ -27,7 +27,7 @@ backend specs reside all in the **spec** folder:
 |migrations|tests for db migrations|
 |policies|tests for pundit policies|
 
-## End two End / System Tests
+## End to End / System Tests
 
 Those tests are running the full stack. So there's a webbrowser (firefox) startet in the background and tests are clicking/navigating through the application. 
 
