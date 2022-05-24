@@ -8,6 +8,7 @@ wsl for Linux command Line:
 https://docs.microsoft.com/en-us/windows/wsl/install-win10
 for firefox:
 https://virtualizationreview.com/articles/2017/02/08/graphical-programs-on-windows-subsystem-on-linux.aspx
+Also take a look at [Windows](https://github.com/puzzle/cryptopus/wiki/Development).
 
 ### Prerequisites:
 
