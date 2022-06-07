@@ -30,6 +30,15 @@ Follow these steps before you release:
     - Search for folder
     - Search for encryptable name
     - Search for encryptable description
+    - Search for non-existing team, folder, encryptable
+    - Click on Cryptopus logo top left
+    - Add new team with add-dropdown right side of the search bar
+    - Save without name
+    - Add new folder with add-dropdown right side of the search bar
+    - Save without name
+    - Add new encryptable with add-dropdown right side of the search bar
+    - Save without name and folder
+    - Logout from cryptopus
 
 
 - Update changelog
