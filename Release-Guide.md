@@ -23,7 +23,7 @@ Follow these steps before you release:
   - Edit encryptable
   - Save changes
   
-### Smoke test set 2
+#### Smoke test set 2
   - Open a folder
   - Edit folder name
   - Save changes
@@ -32,12 +32,12 @@ Follow these steps before you release:
   - Add new teammember
   - Remove teammember
 
-### Smoke test set 3
+#### Smoke test set 3
   - Open a team
   - Favourise team
   - Check favourite teams for new team
    
-### Smoke test set 4
+#### Smoke test set 4
    - Search for team
    - Search for folder
    - Search for encryptable name
@@ -45,12 +45,12 @@ Follow these steps before you release:
    - Search for non-existing team, folder, encryptable
 
  #### Smoke test set 5
-    - Add new team with add-dropdown right side of the search bar
-    - Save without name
-    - Add new folder with add-dropdown right side of the search bar
-    - Save without name
-    - Add new encryptable with add-dropdown right side of the search bar
-    - Save without name and folder
+   - Add new team with add-dropdown right side of the search bar
+   - Save without name
+   - Add new folder with add-dropdown right side of the search bar
+   - Save without name
+   - Add new encryptable with add-dropdown right side of the search bar
+   - Save without name and folder
 
 
 
