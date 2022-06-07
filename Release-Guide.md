@@ -41,9 +41,9 @@ Follow these steps before you release:
     - Logout from cryptopus
 
 
-- Update changelog
-- Create backup
-- Publish fallback
+- [ ] Update changelog
+- [ ] Create backup
+- [ ] Publish fallback
 
 
 
