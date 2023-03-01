@@ -7,21 +7,20 @@ there's an official build on quay.io: https://quay.io/repository/puzzle/cryptopu
 |latest|testing / dev|built from master branch which includes most recent but maybe unstable features|
 |stable|production|built from stable branch with most recent tested/stable features|
 
-## Run with Mysql
+## Run with Postgresql
 
 For ubuntu:
 
 1. ​[Install Docker](https://docs.docker.com/engine/installation/ubuntulinux/)
 2. Install docker-compose: `sudo apt-get install docker-compose`
-3. `mkdir -p ~/docker/cryptopus-mysql && cd ~/docker/cryptopus-mysql`
-4. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/config/docker/mysql/docker-compose.yml`
-5. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/config/docker/mysql/mysql-prod.env.tmpl -O mysql-prod.env`
-6. edit mysql-prod.env
+3. `mkdir -p ~/docker/cryptopus-postgresql && cd ~/docker/cryptopus-postgresql`
+4. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/config/docker/postgresql/docker-compose.yml`
+5. `wget https://raw.githubusercontent.com/puzzle/cryptopus/master/config/docker/postgresql/postgres-prod.env.tmpl -O postgres-prod.env`
+6. edit postgres-prod.env
 7. `usermod -a -G docker yourlocalusername`
-8. edit docker-compose.yml: replace _localhost_ with _127.0.0.1_ under ports
-9. `docker-compose up`
-10. `docker exec -it cryptopus /bin/bash`
-11. `bundle exec rake db:setup`
+8. `docker-compose up`
+9. `docker exec -it cryptopus /bin/bash`
+10. `bundle exec rake db:setup`
 11. http://127.0.0.1:8080
 
 ## Run with Sqlite
