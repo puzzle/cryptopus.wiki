@@ -12,3 +12,5 @@ https://www.npmjs.com/package/npm-check
 5. If yes fix the tests if no add your coach as reviewer to the pr
 
 ### Useful tipps
+
+- If the ember-auto-import package has to be updated, check its documentation, if you're upgrading from ember 3.28 to 4.x be aware that the ember-auto-import stores your dependencies in multiple chunk and that you have to reconfigure webpack to create one chunk with an absolute path to reference in your application.
