@@ -3,23 +3,12 @@
 ### Useful tool to check outdated dependencies
 https://www.npmjs.com/package/npm-check
 
-### Workflow
-When npm-check asks if dependency is still used
+### Approach
 
-1. Remove it in package.json
-2. Execute yarn install in the emberconsole inside the docker-image.
-3. Restart the docker-image
-4. Run tests in localhost:4200/tests
-5. If tests fail add dependency back to package.json
+1. Update the `ember-source` and `ember-cli` package to the next LTS version.
+2. After updating the these two packages update every package which is related to them (See Ember documentation https://guides.emberjs.com/release/)
+3. Then check the browser console and remove all deprecations and errors step by step
+4. After you removed all errors and deprecations push your branch and check if any tests fail
+5. If yes fix the tests if no add your coach as reviewer to the pr
 
-When npm-check tells you that a dependency is outdated
-
-1. Change the version to the version you want to upgrade it to
-2. Execute yarn install in the emberconsole inside the docker-image.
-3. Restart the docker-image
-4. Run tests in localhost:4200/tests
-5. If tests fail downgrade version to newest working version
-
-After upgrading all dependencys in package.json check Dependabot for leftover security allerts
-
-If security alerts are coming from a dependency not used in package.json check why it is used with `yarn why <dependency_name>`
+### Useful tipps
