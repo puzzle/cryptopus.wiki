@@ -17,5 +17,7 @@ https://www.npmjs.com/package/npm-check
 
 - **STRATEGY:** At the start of each day, write a checklist of which points you have to do today and write a step-by-step strategy on how you're going to solve your problems this helps keeping track of all the upcoming errors and can be extremely useful to other developers which have to help you.
 
+- **REBASING:** An update takes usually longer than just a day especially if you upgrade ember to a major version. Because of that you shouldn't forget to rebase at the start of each day, why you are upgrading the ember version other developers implement features and it can be really frustrating to rebase ALL the features your colleagues have coded at the end of your upgrade. 
+
 ### Update note 18.07.2023
 https://codimd.puzzle.ch/s/GPSWWFvDw
