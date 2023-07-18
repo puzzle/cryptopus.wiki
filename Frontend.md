@@ -7,7 +7,7 @@ https://www.npmjs.com/package/npm-check
 
 1. Update the `ember-source` and `ember-cli` package to the next LTS version.
 2. After updating the these two packages update every package which is related to them (See Ember documentation https://guides.emberjs.com/release/)
-3. Then check the browser console and remove all deprecations and errors step by step
+3. Then check the browser console and remove all deprecations and errors step by step, if necessary update other packages
 4. After you removed all errors and deprecations push your branch and check if any tests fail
 5. If yes fix the tests if no add your coach as reviewer to the pr
 
