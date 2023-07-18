@@ -18,4 +18,4 @@ https://www.npmjs.com/package/npm-check
 - **STRATEGY:** At the start of each day, write a checklist of which points you have to do today and write a step-by-step strategy on how you're going to solve your problems this helps keeping track of all the upcoming errors and can be extremely useful to other developers which have to help you.
 
 ### Update note 18.07.2023
-https://codimd.puzzle.ch/tGhXgK1kTKimo0Cv473FJA#
+https://codimd.puzzle.ch/s/GPSWWFvDw
