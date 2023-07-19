@@ -111,3 +111,14 @@
 3. Decrypt encrypted team-password with admin's private key 
 4. Team-password is encrypted with Bob's new public key
 
+## User Bob transfers encryptable
+
+1. Bob wants to share an encryptable with Alice
+2. He encrypts the encryptable with a random transfer password
+3. Then He encrypts the random transfer password with the public key of Alice
+4. Afterward Alice decrypts the random transfer password with her private key
+5. With the random transfer password she is now able to decrypt the encryptable
+6. The cleartext encryptable is then finally encrypted with the personal team password of Alice
+
+![transfer encryptable workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_transfer_encryptable.png)
+
