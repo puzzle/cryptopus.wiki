@@ -2,19 +2,21 @@
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
-| Name | Description |
-|:------------|:-----------------|
-|private_key encrypted|Private RSA key encrypted with user's password|
-|private_key|Unencrypted private RSA key to decrypt team passwords|
-|public_key|Public RSA key to encrypt team passwords|
-|Clear-text team-password|Password from team as clear-text. Password is a randomly generated AES-256 key|
-|Encrypted team-password|Team-password encrypted with public RSA key|
-|Clear-text account data|account data(password, username, attachment) as clear-text|
-|Clear-text account data|account data(password, username, attachment) encrypted with public with teampassword|
-|Clear-text user-password|Password from user as clear-text|
-|Encrypted user-password|User-password encrypted with public RSA key|
-|User Bob|An example user named Bob|
-|User Alice|An example user named Alice|
+| Name                                         | Description                                                                          |
+|:---------------------------------------------|:-------------------------------------------------------------------------------------|
+| private_key encrypted                        | Private RSA key encrypted with user's password                                       |
+| private_key                                  | Unencrypted private RSA key to decrypt team passwords                                |
+| public_key                                   | Public RSA key to encrypt team passwords                                             |
+| Clear-text team-password                     | Password from team as clear-text. Password is a randomly generated AES-256 key       |
+| Encrypted team-password                      | Team-password encrypted with public RSA key                                          |
+| Random transfer-password                     | Random password generated to encrypt an encryptable which is going to be transferred |
+| Encrypted random transfer-password encrypted | Random transfer-password encrypted with receivers public_key                         |
+| Clear-text account data                      | account data(password, username, attachment) as clear-text                           |
+| Clear-text account data                      | account data(password, username, attachment) encrypted with public with teampassword |
+| Clear-text user-password                     | Password from user as clear-text                                                     |
+| Encrypted user-password                      | User-password encrypted with public RSA key                                          |
+| User Bob                                     | An example user named Bob                                                            |
+| User Alice                                   | An example user named Alice                                                          |
 
 ## Encryption technologies
 
@@ -113,12 +115,12 @@
 
 ## User Bob transfers encryptable
 
+![transfer encryptable workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_transfer_encryptable.png)
+
 1. Bob wants to share an encryptable with Alice
 2. He encrypts the encryptable with a random transfer password
 3. Then He encrypts the random transfer password with the public key of Alice
 4. Afterward Alice decrypts the random transfer password with her private key
 5. With the random transfer password she is now able to decrypt the encryptable
 6. The cleartext encryptable is then finally encrypted with the personal team password of Alice
-
-![transfer encryptable workflow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_transfer_encryptable.png)
 
