@@ -2,29 +2,28 @@
 
 ![Caption](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/caption.png)
 
-| Name                                         | Description                                                                          |
-|:---------------------------------------------|:-------------------------------------------------------------------------------------|
-| private_key encrypted                        | Private RSA key encrypted with user's password                                       |
-| private_key                                  | Unencrypted private RSA key to decrypt team passwords                                |
-| public_key                                   | Public RSA key to encrypt team passwords                                             |
-| Clear-text team-password                     | Password from team as clear-text. Password is a randomly generated AES-256 key       |
-| Encrypted team-password                      | Team-password encrypted with public RSA key                                          |
-| Random transfer-password                     | Random password generated to encrypt an encryptable which is going to be transferred |
-| Encrypted random transfer-password encrypted | Random transfer-password encrypted with receivers public_key                         |
-| Clear-text account data                      | account data(password, username, attachment) as clear-text                           |
-| Clear-text account data                      | account data(password, username, attachment) encrypted with public with teampassword |
-| Clear-text user-password                     | Password from user as clear-text                                                     |
-| Encrypted user-password                      | User-password encrypted with public RSA key                                          |
-| User Bob                                     | An example user named Bob                                                            |
-| User Alice                                   | An example user named Alice                                                          |
+| Name                                         | Description                                                                                                                   |
+|:---------------------------------------------|:------------------------------------------------------------------------------------------------------------------------------|
+| private_key encrypted                        | Private RSA key encrypted with user's password                                                                                |
+| private_key                                  | Unencrypted private RSA key to decrypt team passwords                                                                         |
+| public_key                                   | Public RSA key to encrypt team passwords                                                                                      |
+| Clear-text team-password                     | Password from team as clear-text. Password is a randomly generated AES-256 key                                                |
+| Encrypted team-password                      | Team-password encrypted with public RSA key                                                                                   |
+| Random transfer-password                     | Random password generated to encrypt an encryptable which is going to be transferred                                          |
+| Encrypted random transfer-password encrypted | Random transfer-password encrypted with receivers public_key                                                                  |
+| Clear-text encryptable data                  | encryptable data(password, username, attachment, token, pin, email, custom attribute) as clear-text                           |
+| Clear-text encryptable data                  | encryptable data(password, username, attachment, token, pin, email, custom attribute) encrypted with public with teampassword |
+| Clear-text user-password                     | Password from user as clear-text                                                                                              |
+| Encrypted user-password                      | User-password encrypted with public RSA key                                                                                   |
+| User Bob                                     | An example user named Bob                                                                                                     |
+| User Alice                                   | An example user named Alice                                                                                                   |
 
 ## Encryption technologies
 
-|What|Keylength|
-|:------------|:-----------------|
-|RSA Keys|RSA 2048|
-|Team Password|AES 256|
-
+| What          | Keylength |
+|:--------------|:----------|
+| RSA Keys      | RSA 2048  |
+| Team Password | AES 256   |
 
 ## Create new User
 
@@ -33,7 +32,6 @@
 1. A new RSA key pair is generated
 2. RSA private key is encrypted with user's password
 3. RSA key pair saved as User attributes
-
 
 ## User Bob creates new Team
 
@@ -54,23 +52,20 @@
 2. Team-password is encrypted with Alice's public key
 3. Encrypted password saved in new Teammember as attribute
 
+## User Bob creates encryptable
 
-## User Bob creates account
-
-![Create acc work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_creat_account.png)
+![Create acc work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_create_encryptable.png)
 
 1. Encrypted team-password is decrypted with Bob's private key
-2. Account-data is encrypted with plain-text team-password
-3. Encrypted account-data saved as Account attributes
+2. Encryptable-data is encrypted with plain-text team-password
+3. Encrypted encryptable-data saved as Encryptable attributes
 
-
-## User Bob reads account data
+## User Bob reads encryptable data
 
 ![Read acc pw as user work-flow](https://raw.githubusercontent.com/wiki/puzzle/cryptopus/img/workflow_read_acc_pw_as_user.png)
 
 1. Encrypted team-password is decrypted with Bob's private key
-2. Encrypted account-data is decrypted with plain-text team-password
-
+2. Encrypted encryptable-data is decrypted with plain-text team-password
 
 ## User Bob login
 
@@ -78,7 +73,6 @@
 
 1. Decrypt encrypted private RSA key with Bob's plain-text user-password
 2. Save decrypted private RSA key in Session
-
 
 **The private RSA key will never be saved in plain-text except in a session!**
 
@@ -100,9 +94,8 @@
 
 1. Root logs in and applies Bob's recrypt request
 2. Process all teams with Bob's membership which are accessible by root
-3. Decrypt encrypted team-password with root's private key 
+3. Decrypt encrypted team-password with root's private key
 4. Team-password is encrypted with Bob's new public key
-
 
 ## Admin process Bobs recrypt request
 
@@ -110,7 +103,7 @@
 
 1. Admin logs in and applies Bob's recrypt request
 2. Process all teams with Bob's membership which are accessible by admin
-3. Decrypt encrypted team-password with admin's private key 
+3. Decrypt encrypted team-password with admin's private key
 4. Team-password is encrypted with Bob's new public key
 
 ## User Bob transfers encryptable
